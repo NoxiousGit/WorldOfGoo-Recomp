@@ -1,0 +1,319 @@
+﻿chapter,scene,frame,family,keys,nQuads,unpackedBytes,onlyHUD
+1,GoingUp,1215,decors,0 1 2 3 4 6 7 8 9 10 12 13,22,10017152,0
+1,GoingUp,1215,interface,39 61 62 67 68,6,3305952,0
+1,GoingUp,1215,mobiles,46 49 50 51 52 53 54,41,100624,0
+1,GoingUp,1215,particules,56 58 59,8,85120,0
+1,GoingUp,1215,physique,47,6,262144,0
+1,GoingUp,1260,decors,0 1 2 3 4 6 7 8 9 10 12 13,22,10017152,0
+1,GoingUp,1260,interface,39 61 62 67 68,6,3305952,0
+1,GoingUp,1260,mobiles,46 49 50 52 53 54,40,96528,0
+1,GoingUp,1260,particules,56 57 58 59,8,139840,0
+1,GoingUp,1260,physique,47,6,262144,0
+1,GoingUp,1290,decors,0 1 2 3 4 6 7 8 9 10 12 13,22,10017152,0
+1,GoingUp,1290,interface,39 61 62 67 68,6,3305952,0
+1,GoingUp,1290,mobiles,46 49 50 52 53 54,41,96528,0
+1,GoingUp,1290,particules,56 57 58 59,8,139840,0
+1,GoingUp,1290,physique,47,6,262144,0
+1,EconomicDivide,1770,decors,0 1 2 4 5 6 7 9 10 12 14 16 40 41,30,13224640,0
+1,EconomicDivide,1770,interface,61 62 67 68,5,934272,0
+1,EconomicDivide,1770,mobiles,46 49 50 51 52 53 54,47,100624,0
+1,EconomicDivide,1770,physique,47,7,262144,0
+1,EconomicDivide,1815,decors,0 1 2 4 5 6 7 9 10 12 14 16 40 41,30,13224640,0
+1,EconomicDivide,1815,interface,61 62 67 68,5,934272,0
+1,EconomicDivide,1815,mobiles,46 49 50 51 52 53 54,55,100624,0
+1,EconomicDivide,1815,physique,47,7,262144,0
+1,EconomicDivide,1845,decors,0 1 2 4 5 6 7 9 10 12 14 16 40 41,30,13224640,0
+1,EconomicDivide,1845,interface,61 62 67 68,5,934272,0
+1,EconomicDivide,1845,mobiles,46 49 50 51 52 53 54,54,100624,0
+1,EconomicDivide,1845,physique,47,7,262144,0
+1,HangLow,2355,decors,6 8 9 12 15 17 42 45,11,11434784,0
+1,HangLow,2355,interface,61 62 67 68,5,934272,0
+1,HangLow,2355,physique,43 44,2,3358368,0
+1,HangLow,2385,decors,6 8 9 12 15 17 42 45,11,11434784,0
+1,HangLow,2385,interface,61 62 67 68,5,934272,0
+1,HangLow,2385,physique,43 44,2,3358368,0
+1,HangLow,2415,decors,6 8 9 12 15 17 42 45,11,11434784,0
+1,HangLow,2415,interface,61 62 67 68,5,934272,0
+1,HangLow,2415,physique,43 44,2,3358368,0
+1,FlyingMachine,2805,decors,1 2 5 6 8 9 12 16,11,6861664,0
+1,FlyingMachine,2805,interface,61 62 67 68,5,934272,0
+1,FlyingMachine,2835,decors,1 2 5 6 8 9 12 16,11,6861664,0
+1,FlyingMachine,2835,interface,61 62 67 68,5,934272,0
+1,FlyingMachine,2880,decors,1 2 5 6 8 9 12 16,11,6861664,0
+1,FlyingMachine,2880,interface,61 62 67 68,5,934272,0
+1,FistyReachesOut,3450,decors,0 1 6 7 10 12 16,14,4390880,0
+1,FistyReachesOut,3450,interface,61 62 67 68,5,934272,0
+1,FistyReachesOut,3450,particules,56 58 59 60,8,121600,0
+1,FistyReachesOut,3480,decors,0 1 6 7 10 12 16,14,4390880,0
+1,FistyReachesOut,3480,interface,61 62 67 68,5,934272,0
+1,FistyReachesOut,3480,particules,56 58 59 60,8,121600,0
+1,FistyReachesOut,3525,decors,0 1 6 7 10 12 16,14,4390880,0
+1,FistyReachesOut,3525,interface,61 62 67 68,5,934272,0
+1,FistyReachesOut,3525,particules,56 58 59 60,8,121600,0
+1,ImpaleSticky,3960,decors,0 1 4 6 8 9 12 16,21,5095392,0
+1,ImpaleSticky,3960,interface,61 62 67 68,5,934272,0
+1,ImpaleSticky,3960,mobiles,46 49 50 51 52 53 54,81,100624,0
+1,ImpaleSticky,3960,physique,47,5,262144,0
+1,ImpaleSticky,4005,decors,0 1 4 6 8 9 12 16,21,5095392,0
+1,ImpaleSticky,4005,interface,61 62 67 68,5,934272,0
+1,ImpaleSticky,4005,mobiles,46 49 50 51 52 53 54,77,100624,0
+1,ImpaleSticky,4005,physique,47,5,262144,0
+1,ImpaleSticky,4035,decors,0 1 4 6 8 9 12 16,21,5095392,0
+1,ImpaleSticky,4035,interface,61 62 67 68,5,934272,0
+1,ImpaleSticky,4035,mobiles,46 49 50 51 52 53 54,85,100624,0
+1,ImpaleSticky,4035,physique,47,5,262144,0
+1,TowerOfGoo,4275,decors,0 1 2 3 4 6 7 9 10 12 13,26,9844096,0
+1,TowerOfGoo,4275,interface,61 62 67 68,5,934272,0
+1,TowerOfGoo,4275,mobiles,46 49 50 51 52 53 54,122,100624,0
+1,TowerOfGoo,4275,physique,47,6,262144,0
+1,TowerOfGoo,4320,decors,0 1 2 3 4 6 7 9 10 12 13,26,9844096,0
+1,TowerOfGoo,4320,interface,61 62 67 68,5,934272,0
+1,TowerOfGoo,4320,mobiles,46 49 50 51 52 53 54,164,100624,0
+1,TowerOfGoo,4320,physique,47,6,262144,0
+1,TowerOfGoo,4350,decors,0 1 2 3 4 6 7 9 10 12 13,26,9844096,0
+1,TowerOfGoo,4350,interface,61 62 67 68,5,934272,0
+1,TowerOfGoo,4350,mobiles,46 49 50 51 52 53 54,168,100624,0
+1,TowerOfGoo,4350,physique,47,6,262144,0
+1,Tumbler,4815,decors,6 8 9 12 15 17,8,3366880,0
+1,Tumbler,4815,interface,61 62 67 68,5,934272,0
+1,Tumbler,4845,decors,6 8 9 12 15 17,8,3366880,0
+1,Tumbler,4845,interface,61 62 67 68,5,934272,0
+1,Tumbler,4890,decors,6 8 9 12 15 17,8,3366880,0
+1,Tumbler,4890,interface,61 62 67 68,5,934272,0
+1,IvyTower,5265,decors,1 2 6 9 12 16,9,6336352,0
+1,IvyTower,5265,interface,61 62 67 68,5,934272,0
+1,IvyTower,5265,particules,56 57 58 59 60,90,176320,0
+1,IvyTower,5295,decors,1 2 6 9 12 16,9,6336352,0
+1,IvyTower,5295,interface,61 62 67 68,5,934272,0
+1,IvyTower,5295,particules,56 57 58 59 60,90,176320,0
+1,IvyTower,5340,decors,1 2 6 9 12 16,9,6336352,0
+1,IvyTower,5340,interface,61 62 67 68,5,934272,0
+1,IvyTower,5340,particules,56 57 58 59 60,90,176320,0
+1,Chain,6045,decors,6 7 8 9 10 12 16,21,1615840,0
+1,Chain,6045,interface,61 62 67 68,5,934272,0
+1,Chain,6075,decors,6 7 8 9 10 12 16,21,1615840,0
+1,Chain,6075,interface,61 62 67 68,5,934272,0
+1,Chain,6120,decors,6 7 8 9 10 12 16,21,1615840,0
+1,Chain,6120,interface,61 62 67 68,5,934272,0
+1,OdeToBridgeBuilder,6825,decors,6 7 8 9 10 12 17,27,1615840,0
+1,OdeToBridgeBuilder,6825,interface,61 62 67 68,5,934272,0
+1,OdeToBridgeBuilder,6870,decors,6 7 8 9 10 12 17,27,1615840,0
+1,OdeToBridgeBuilder,6870,interface,61 62 67 68,5,934272,0
+1,OdeToBridgeBuilder,6900,decors,6 7 8 9 10 12 17,27,1615840,0
+1,OdeToBridgeBuilder,6900,interface,61 62 67 68,5,934272,0
+1,RegurgitationPumpingStation,7140,decors,16,1,63200,0
+1,RegurgitationPumpingStation,7140,interface,61 62 67 68,5,934272,0
+1,RegurgitationPumpingStation,7185,decors,16,1,63200,0
+1,RegurgitationPumpingStation,7185,interface,61 62 67 68,5,934272,0
+1,RegurgitationPumpingStation,7215,decors,16,1,63200,0
+1,RegurgitationPumpingStation,7215,interface,61 62 67 68,5,934272,0
+2,Drool,1425,decors,0 6 9 12 16,6,1432544,0
+2,Drool,1425,interface,61 62 67 68,5,934272,0
+2,Drool,1425,particules,56 57 58 59 60,30,176320,0
+2,Drool,1470,decors,0 6 9 12 16,6,1432544,0
+2,Drool,1470,interface,61 62 67 68,5,934272,0
+2,Drool,1470,particules,56 57 58 59 60,30,176320,0
+2,Drool,1500,decors,0 6 9 12 16,6,1432544,0
+2,Drool,1500,interface,61 62 67 68,5,934272,0
+2,Drool,1500,particules,56 57 58 59 60,30,176320,0
+2,FlyAwayLittleOnes,2145,decors,0 6 7 12 16,7,1432544,0
+2,FlyAwayLittleOnes,2145,interface,61 62 67 68,5,934272,0
+2,FlyAwayLittleOnes,2190,decors,0 6 7 12 16,7,1432544,0
+2,FlyAwayLittleOnes,2190,interface,61 62 67 68,5,934272,0
+2,FlyAwayLittleOnes,2220,decors,0 6 7 12 16,7,1432544,0
+2,FlyAwayLittleOnes,2220,interface,61 62 67 68,5,934272,0
+2,BlusteryDay,2655,decors,6 7 12 16,5,1096672,0
+2,BlusteryDay,2655,interface,61 62 67 68,5,934272,0
+2,BlusteryDay,2700,decors,6 7 12 16,5,1096672,0
+2,BlusteryDay,2700,interface,61 62 67 68,5,934272,0
+2,BlusteryDay,2730,decors,6 7 12 16,5,1096672,0
+2,BlusteryDay,2730,interface,61 62 67 68,5,934272,0
+2,ImmigrationNaturalizationUnit,3270,decors,0 1 6 7 9 10 12 14 16 20,13,7709664,0
+2,ImmigrationNaturalizationUnit,3270,interface,61 62 67 68,5,934272,0
+2,ImmigrationNaturalizationUnit,3270,particules,56 57 58 59 60,30,176320,0
+2,ImmigrationNaturalizationUnit,3315,decors,0 1 6 7 9 10 12 14 16 20,13,7709664,0
+2,ImmigrationNaturalizationUnit,3315,interface,61 62 67 68,5,934272,0
+2,ImmigrationNaturalizationUnit,3315,particules,56 57 58 59 60,30,176320,0
+2,ImmigrationNaturalizationUnit,3345,decors,0 1 6 7 9 10 12 14 16 20,13,7709664,0
+2,ImmigrationNaturalizationUnit,3345,interface,61 62 67 68,5,934272,0
+2,ImmigrationNaturalizationUnit,3345,particules,56 57 58 59 60,30,176320,0
+2,BeautySchool,3900,decors,0 1 10 16 20,12,5454560,0
+2,BeautySchool,3900,interface,61 62 67 68,5,934272,0
+2,BeautySchool,3900,particules,56 57 58 59 60,90,176320,0
+2,BeautySchool,3945,decors,0 1 10 16 20,12,5454560,0
+2,BeautySchool,3945,interface,61 62 67 68,5,934272,0
+2,BeautySchool,3945,particules,56 57 58 59 60,90,176320,0
+2,BeautySchool,3975,decors,0 1 10 16 20,12,5454560,0
+2,BeautySchool,3975,interface,61 62 67 68,5,934272,0
+2,BeautySchool,3975,particules,56 57 58 59 60,90,176320,0
+2,VolcanicPercolatorDaySpa,4380,decors,7 9 10 13 16 20,7,3449568,0
+2,VolcanicPercolatorDaySpa,4380,interface,61 62 67 68,5,934272,0
+2,VolcanicPercolatorDaySpa,4425,decors,7 9 10 13 16 20,7,3449568,0
+2,VolcanicPercolatorDaySpa,4425,interface,61 62 67 68,5,934272,0
+2,VolcanicPercolatorDaySpa,4455,decors,7 9 10 13 16 20,7,3449568,0
+2,VolcanicPercolatorDaySpa,4455,interface,61 62 67 68,5,934272,0
+2,LeapHole,4770,decors,0 1 2 3 4 6 7 9 10 12 14 16,21,10185824,0
+2,LeapHole,4770,interface,61 62 67 68,5,934272,0
+2,LeapHole,4770,particules,56 57 58 59 60,34,176320,0
+2,LeapHole,4815,decors,0 1 2 3 4 6 7 9 10 12 14 16,21,10185824,0
+2,LeapHole,4815,interface,61 62 67 68,5,934272,0
+2,LeapHole,4815,particules,56 57 58 59 60,34,176320,0
+2,LeapHole,4845,decors,0 1 2 3 4 6 7 9 10 12 14 16,21,10185824,0
+2,LeapHole,4845,interface,61 62 67 68,5,934272,0
+2,LeapHole,4845,particules,56 57 58 59 60,34,176320,0
+2,Whistler,5295,decors,1 2 6 7 12 13 16,12,7106400,0
+2,Whistler,5295,interface,61 62 67 68,5,934272,0
+2,Whistler,5325,decors,1 2 6 7 12 13 16,12,7106400,0
+2,Whistler,5325,interface,61 62 67 68,5,934272,0
+2,Whistler,5355,decors,1 2 6 7 12 13 16,12,7106400,0
+2,Whistler,5355,interface,61 62 67 68,5,934272,0
+2,BeautyAndTheTentacle,6045,decors,6 7 9 10 12 16 20,10,3539936,0
+2,BeautyAndTheTentacle,6045,interface,61 62 67 68,5,934272,0
+2,BeautyAndTheTentacle,6075,decors,6 7 9 10 12 16 20,10,3539936,0
+2,BeautyAndTheTentacle,6075,interface,61 62 67 68,5,934272,0
+2,BeautyAndTheTentacle,6120,decors,6 7 9 10 12 16 20,10,3539936,0
+2,BeautyAndTheTentacle,6120,interface,61 62 67 68,5,934272,0
+2,RedCarpet,6720,decors,7 8 9 10 15 17,13,2852576,0
+2,RedCarpet,6720,interface,61 62 67 68,5,934272,0
+2,RedCarpet,6750,decors,7 8 9 10 15 17,13,2852576,0
+2,RedCarpet,6750,interface,61 62 67 68,5,934272,0
+2,RedCarpet,6795,decors,7 8 9 10 15 17,13,2852576,0
+2,RedCarpet,6795,interface,61 62 67 68,5,934272,0
+2,GeneticSortingMachine,7305,decors,8 9 10 16,5,582368,0
+2,GeneticSortingMachine,7305,interface,61 62 67 68,5,934272,0
+2,GeneticSortingMachine,7350,decors,8 9 10 16,5,582368,0
+2,GeneticSortingMachine,7350,interface,61 62 67 68,5,934272,0
+2,GeneticSortingMachine,7380,decors,8 9 10 16,5,582368,0
+2,GeneticSortingMachine,7380,interface,61 62 67 68,5,934272,0
+3,BurningMan,1335,decors,6 9 12 17,5,1096672,0
+3,BurningMan,1335,interface,61 62 67 68,5,934272,0
+3,BurningMan,1380,decors,6 9 12 17,5,1096672,0
+3,BurningMan,1380,interface,61 62 67 68,5,934272,0
+3,BurningMan,1410,decors,6 9 12 17,5,1096672,0
+3,BurningMan,1410,interface,61 62 67 68,5,934272,0
+3,SecondHandSmoke,1890,decors,6 7 8 9 10 12 17,13,1615840,0
+3,SecondHandSmoke,1890,interface,61 62 67 68,5,934272,0
+3,SecondHandSmoke,1935,decors,6 7 8 9 10 12 17,13,1615840,0
+3,SecondHandSmoke,1935,interface,61 62 67 68,5,934272,0
+3,SecondHandSmoke,1965,decors,6 7 8 9 10 12 17,13,1615840,0
+3,SecondHandSmoke,1965,interface,61 62 67 68,5,934272,0
+3,MistysLongBonyRoad,2655,decors,0 6 7 10 12 16,9,1605600,0
+3,MistysLongBonyRoad,2655,interface,61 62 67 68,5,934272,0
+3,MistysLongBonyRoad,2700,decors,0 6 7 10 12 16,9,1605600,0
+3,MistysLongBonyRoad,2700,interface,61 62 67 68,5,934272,0
+3,MistysLongBonyRoad,2730,decors,0 6 7 10 12 16,9,1605600,0
+3,MistysLongBonyRoad,2730,interface,61 62 67 68,5,934272,0
+3,ThirdWheel,3330,decors,1 6 10 12 16 20,11,5979104,0
+3,ThirdWheel,3330,interface,61 62 67 68,5,934272,0
+3,ThirdWheel,3375,decors,1 6 10 12 16 20,11,5979104,0
+3,ThirdWheel,3375,interface,61 62 67 68,5,934272,0
+3,ThirdWheel,3405,decors,1 6 10 12 16 20,11,5979104,0
+3,ThirdWheel,3405,interface,61 62 67 68,5,934272,0
+3,WaterLock,3885,decors,6 8 9 12 14 16,8,2318304,0
+3,WaterLock,3885,interface,61 62 67 68,5,934272,0
+3,WaterLock,3915,decors,6 8 9 12 14 16,8,2318304,0
+3,WaterLock,3915,interface,61 62 67 68,5,934272,0
+3,WaterLock,3945,decors,6 8 9 12 14 16,8,2318304,0
+3,WaterLock,3945,interface,61 62 67 68,5,934272,0
+3,SuperFuseChallengeTime,4785,decors,7 8 9 10 16,7,755424,0
+3,SuperFuseChallengeTime,4785,interface,61 62 67 68,5,934272,0
+3,SuperFuseChallengeTime,4830,decors,7 8 9 10 16,7,755424,0
+3,SuperFuseChallengeTime,4830,interface,61 62 67 68,5,934272,0
+3,SuperFuseChallengeTime,4860,decors,7 8 9 10 16,7,755424,0
+3,SuperFuseChallengeTime,4860,interface,61 62 67 68,5,934272,0
+3,UpperShaft,5535,decors,6 10 12,4,1033472,0
+3,UpperShaft,5535,interface,61 62 67 68,5,934272,0
+3,UpperShaft,5580,decors,6 10 12,4,1033472,0
+3,UpperShaft,5580,interface,61 62 67 68,5,934272,0
+3,UpperShaft,5610,decors,6 10 12,4,1033472,0
+3,UpperShaft,5610,interface,61 62 67 68,5,934272,0
+3,YouHaveToExplodeTheHead,6090,decors,6 7 9 10 12 16,9,1442784,0
+3,YouHaveToExplodeTheHead,6090,interface,61 62 67 68,5,934272,0
+3,YouHaveToExplodeTheHead,6135,decors,6 7 9 10 12 16,9,1442784,0
+3,YouHaveToExplodeTheHead,6135,interface,61 62 67 68,5,934272,0
+3,YouHaveToExplodeTheHead,6165,decors,6 7 9 10 12 16,9,1442784,0
+3,YouHaveToExplodeTheHead,6165,interface,61 62 67 68,5,934272,0
+3,IncinerationDestination,7110,decors,8 9 10 17,5,582368,0
+3,IncinerationDestination,7110,interface,61 62 67 68,5,934272,0
+3,IncinerationDestination,7140,decors,8 9 10 17,5,582368,0
+3,IncinerationDestination,7140,interface,61 62 67 68,5,934272,0
+3,IncinerationDestination,7170,decors,8 9 10 17,5,582368,0
+3,IncinerationDestination,7170,interface,61 62 67 68,5,934272,0
+3,ProductLauncher,7500,decors,16,1,63200,0
+3,ProductLauncher,7500,interface,61 62 67 68,5,934272,0
+3,ProductLauncher,7530,decors,16,1,63200,0
+3,ProductLauncher,7530,interface,61 62 67 68,5,934272,0
+3,ProductLauncher,7560,decors,16,1,63200,0
+3,ProductLauncher,7560,interface,61 62 67 68,5,934272,0
+4,HelloWorld,1575,interface,61 62 67 68,5,934272,0
+4,HelloWorld,1620,interface,61 62 67 68,5,934272,0
+4,HelloWorld,1650,interface,61 62 67 68,5,934272,0
+4,BulletinBoardSystem,2325,interface,61 62 67 68,5,934272,0
+4,BulletinBoardSystem,2370,interface,61 62 67 68,5,934272,0
+4,BulletinBoardSystem,2400,interface,61 62 67 68,5,934272,0
+4,GrapeVineVirus,2760,interface,61 62 67 68,5,934272,0
+4,GrapeVineVirus,2805,interface,61 62 67 68,5,934272,0
+4,GrapeVineVirus,2835,interface,61 62 67 68,5,934272,0
+4,GraphicProcessingUnit,3705,interface,61 62 67 68,5,934272,0
+4,GraphicProcessingUnit,3735,interface,61 62 67 68,5,934272,0
+4,GraphicProcessingUnit,3765,interface,61 62 67 68,5,934272,0
+4,RoadBlocks,4500,decors,0 6 7 8 9 10 12,17,1888512,0
+4,RoadBlocks,4500,interface,61 62 67 68,5,934272,0
+4,RoadBlocks,4530,decors,0 6 7 8 9 10 12,17,1888512,0
+4,RoadBlocks,4530,interface,61 62 67 68,5,934272,0
+4,RoadBlocks,4575,decors,0 6 7 8 9 10 12,17,1888512,0
+4,RoadBlocks,4575,interface,61 62 67 68,5,934272,0
+4,GracefulFailure,5370,decors,6 7 12,4,1033472,0
+4,GracefulFailure,5370,interface,61 62 67 68,5,934272,0
+4,GracefulFailure,5400,decors,6 7 12,4,1033472,0
+4,GracefulFailure,5400,interface,61 62 67 68,5,934272,0
+4,GracefulFailure,5445,decors,6 7 12,4,1033472,0
+4,GracefulFailure,5445,interface,61 62 67 68,5,934272,0
+4,AB3,6420,decors,0,5,335872,0
+4,AB3,6420,interface,61 62 67 68,5,934272,0
+4,AB3,6465,decors,0,5,335872,0
+4,AB3,6465,interface,61 62 67 68,5,934272,0
+4,AB3,6495,decors,0,5,335872,0
+4,AB3,6495,interface,61 62 67 68,5,934272,0
+4,TheServer,7455,decors,6 9 12,4,1033472,0
+4,TheServer,7455,interface,61 62 67 68,5,934272,0
+4,TheServer,7500,decors,6 9 12,4,1033472,0
+4,TheServer,7500,interface,61 62 67 68,5,934272,0
+4,TheServer,7530,decors,6 9 12,4,1033472,0
+4,TheServer,7530,interface,61 62 67 68,5,934272,0
+4,MOM,7770,interface,61 62 67 68,5,934272,0
+4,MOM,7815,interface,61 62 67 68,5,934272,0
+4,MOM,7845,interface,61 62 67 68,5,934272,0
+4,Deliverance,8145,interface,61 62 67 68,5,934272,0
+4,Deliverance,8175,interface,61 62 67 68,5,934272,0
+4,Deliverance,8205,interface,61 62 67 68,5,934272,0
+5,InfestyTheWorm,1335,decors,6 7 12 16,5,1096672,0
+5,InfestyTheWorm,1335,interface,61 62 67 68,5,934272,0
+5,InfestyTheWorm,1335,particules,56 57 58 59 60,30,176320,0
+5,InfestyTheWorm,1380,decors,6 7 12 16,5,1096672,0
+5,InfestyTheWorm,1380,interface,61 62 67 68,5,934272,0
+5,InfestyTheWorm,1380,particules,56 57 58 59 60,30,176320,0
+5,InfestyTheWorm,1410,decors,6 7 12 16,5,1096672,0
+5,InfestyTheWorm,1410,interface,61 62 67 68,5,934272,0
+5,InfestyTheWorm,1410,particules,56 57 58 59 60,30,176320,0
+5,HTInnovationCommittee,2145,decors,1 6 7 8 9 10 12 16,16,4401120,0
+5,HTInnovationCommittee,2145,interface,61 62 67 68,5,934272,0
+5,HTInnovationCommittee,2145,particules,57 58 60,8,104000,0
+5,HTInnovationCommittee,2175,decors,1 6 7 8 9 10 12 16,16,4401120,0
+5,HTInnovationCommittee,2175,interface,61 62 67 68,5,934272,0
+5,HTInnovationCommittee,2175,particules,57 58 60,8,104000,0
+5,HTInnovationCommittee,2220,decors,1 6 7 8 9 10 12 16,16,4401120,0
+5,HTInnovationCommittee,2220,interface,61 62 67 68,5,934272,0
+5,HTInnovationCommittee,2220,particules,57 58 60,8,104000,0
+5,WeatherVane,2895,decors,8 9 17,3,409312,0
+5,WeatherVane,2895,interface,61 62 67 68,5,934272,0
+5,WeatherVane,2925,decors,8 9 17,3,409312,0
+5,WeatherVane,2925,interface,61 62 67 68,5,934272,0
+5,WeatherVane,2970,decors,8 9 17,3,409312,0
+5,WeatherVane,2970,interface,61 62 67 68,5,934272,0
+5,ObservatoryObservationStation,3705,decors,0 16,3,399072,0
+5,ObservatoryObservationStation,3705,interface,61 62 67 68,5,934272,0
+5,ObservatoryObservationStation,3750,decors,0 16,3,399072,0
+5,ObservatoryObservationStation,3750,interface,61 62 67 68,5,934272,0
+5,ObservatoryObservationStation,3780,decors,0 16,3,399072,0
+5,ObservatoryObservationStation,3780,interface,61 62 67 68,5,934272,0

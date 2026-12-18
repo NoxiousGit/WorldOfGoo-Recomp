@@ -1,0 +1,2 @@
+9f567cdf96c377b410554bae3ec013f64ea8efb580f6efafde979b1c40495c36  WorldOfGoo-Recomp-Builder-1.0-Sources.zip
+e14ff947fb63a126fde040502a31d8caee92ba923562c5d1144305391f7647c4  WorldOfGoo-Recomp-Builder-1.0-Windows-x64.zip

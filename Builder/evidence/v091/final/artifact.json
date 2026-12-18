@@ -1,0 +1,38 @@
+{
+  "source": "v09/app",
+  "patch": "5b25bada8d74a6a9fbdb1bfb96415e33cb482fb59eb0a3797d088f078b086b0a",
+  "sections": {
+    ".wog": {
+      "address": "0x40000",
+      "bytes": 1163264,
+      "sha256": "5dc899d8057b5b17a5c503f53a966350319dbca120fe2d4f0b8576f0e01e3a39",
+      "flags": 6
+    },
+    ".wdata": {
+      "address": "0x15c000",
+      "bytes": 262144,
+      "sha256": "7c867c58f274a7f767cc3b6f6aa926e6245ba228c0dc3ee9c6195f45ee4ec849",
+      "flags": 3
+    }
+  },
+  "compatiblePack": "715572db433c643d1eb7aae5c1d22eaa309cf630de3565cc2c7e7950f541b19d",
+  "revision": "61bc700a8ab73d0324d4cee5cbc744aec9ce64f50bc9ff117f3f3a01d3b5a0f6",
+  "pages": "4297c44cbed491239043b0e2b483cc377c12537e185285ee75be72ae544ba62d",
+  "avd": "4b890a3563026b160bdd60c36c4f604b71f8eb9e1983f316d0a349694039c9a7",
+  "personal": {
+    "package": "org.worldofgoo.recomp",
+    "certificate": "604286e436c68a308a8024ab0638e44e3ea6cbb7fc62f264b4a1fcd8b29d0ffb",
+    "original": "d7b6edec6f8e943fdb9f533da57a9c30b6917bdca45e300eeedbd82658b5a081",
+    "sha256": "b94a6c1293344aa48a97ff1e4ca4239c29e1c6f2510fda55b96edb534d187d31",
+    "repeat": "b94a6c1293344aa48a97ff1e4ca4239c29e1c6f2510fda55b96edb534d187d31",
+    "surface": "d6be6395613550d81ff793e50ea90cec4bbf32d2c9953a289eae1813859279c4"
+  },
+  "lab": {
+    "package": "org.worldofgoo.recomp.lab",
+    "certificate": "604286e436c68a308a8024ab0638e44e3ea6cbb7fc62f264b4a1fcd8b29d0ffb",
+    "original": "c7656ccfd6f8ab3a37ab4d1d9f8e94014859e765366c50a379a18927a2725ab5",
+    "sha256": "23c24fccdf89571a88eb1ad6993e1740a73b9c3324aa9ac22971958cc1a3e72d",
+    "repeat": "23c24fccdf89571a88eb1ad6993e1740a73b9c3324aa9ac22971958cc1a3e72d",
+    "surface": "d6be6395613550d81ff793e50ea90cec4bbf32d2c9953a289eae1813859279c4"
+  }
+}

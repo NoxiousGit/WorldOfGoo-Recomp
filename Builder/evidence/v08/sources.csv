@@ -1,0 +1,856 @@
+﻿chapitre,niveau,instant,trace,famille,statut,ressources,stockageGPU_nominal,images
+1,GoingUp,1221,1215,decors,pack,12,10017152,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,GoingUp,1221,1215,interface,pack,3,2678112,res/images/uiMenu.png | res/images/uiRetry.png | res/levels/GoingUp/tutorialPost.fr.png
+1,GoingUp,1221,1215,particules,pack,3,85120,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png
+1,GoingUp,1221,1215,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,GoingUp,1221,1215,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,GoingUp,1221,1215,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,GoingUp,1221,1215,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,GoingUp,1221,1215,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,GoingUp,1257,1260,decors,pack,12,10017152,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,GoingUp,1257,1260,interface,pack,3,2678112,res/images/uiMenu.png | res/images/uiRetry.png | res/levels/GoingUp/tutorialPost.fr.png
+1,GoingUp,1257,1260,particules,pack,4,139840,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png
+1,GoingUp,1257,1260,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,GoingUp,1257,1260,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,GoingUp,1257,1260,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,GoingUp,1257,1260,mobiles,pack,6,96528,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,GoingUp,1257,1260,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,GoingUp,1293,1290,decors,pack,12,10017152,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,GoingUp,1293,1290,interface,pack,3,2678112,res/images/uiMenu.png | res/images/uiRetry.png | res/levels/GoingUp/tutorialPost.fr.png
+1,GoingUp,1293,1290,particules,pack,4,139840,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png
+1,GoingUp,1293,1290,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,GoingUp,1293,1290,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,GoingUp,1293,1290,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,GoingUp,1293,1290,mobiles,pack,6,96528,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,GoingUp,1293,1290,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,EconomicDivide,1777,1770,decors,pack,14,13224640,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_sil_1.png | res/images/levelimages/tree_stripe1.png | res/levels/EconomicDivide/cliff_left.png | res/levels/EconomicDivide/cliff_right.png
+1,EconomicDivide,1777,1770,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+1,EconomicDivide,1777,1770,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,EconomicDivide,1777,1770,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,EconomicDivide,1777,1770,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,EconomicDivide,1777,1770,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,EconomicDivide,1777,1770,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,EconomicDivide,1813,1815,decors,pack,14,13224640,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_sil_1.png | res/images/levelimages/tree_stripe1.png | res/levels/EconomicDivide/cliff_left.png | res/levels/EconomicDivide/cliff_right.png
+1,EconomicDivide,1813,1815,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+1,EconomicDivide,1813,1815,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,EconomicDivide,1813,1815,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,EconomicDivide,1813,1815,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,EconomicDivide,1813,1815,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,EconomicDivide,1813,1815,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,EconomicDivide,1849,1845,decors,pack,14,13224640,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_sil_1.png | res/images/levelimages/tree_stripe1.png | res/levels/EconomicDivide/cliff_left.png | res/levels/EconomicDivide/cliff_right.png
+1,EconomicDivide,1849,1845,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+1,EconomicDivide,1849,1845,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,EconomicDivide,1849,1845,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,EconomicDivide,1849,1845,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,EconomicDivide,1849,1845,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,EconomicDivide,1849,1845,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,HangLow,2350,2355,decors,pack,8,11434784,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png | res/levels/HangLow/bg.png | res/levels/HangLow/icebridge1.png
+1,HangLow,2350,2355,physique,pack,2,3358368,res/levels/HangLow/iceplatform1.png | res/levels/HangLow/iceplatform2.png
+1,HangLow,2350,2355,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,HangLow,2350,2355,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+1,HangLow,2350,2355,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_gray.png
+1,HangLow,2350,2355,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,HangLow,2350,2355,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,HangLow,2386,2385,decors,pack,8,11434784,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png | res/levels/HangLow/bg.png | res/levels/HangLow/icebridge1.png
+1,HangLow,2386,2385,physique,pack,2,3358368,res/levels/HangLow/iceplatform1.png | res/levels/HangLow/iceplatform2.png
+1,HangLow,2386,2385,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,HangLow,2386,2385,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+1,HangLow,2386,2385,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_gray.png
+1,HangLow,2386,2385,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,HangLow,2386,2385,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,HangLow,2422,2415,decors,pack,8,11434784,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png | res/levels/HangLow/bg.png | res/levels/HangLow/icebridge1.png
+1,HangLow,2422,2415,physique,pack,2,3358368,res/levels/HangLow/iceplatform1.png | res/levels/HangLow/iceplatform2.png
+1,HangLow,2422,2415,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,HangLow,2422,2415,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+1,HangLow,2422,2415,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_gray.png
+1,HangLow,2422,2415,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,HangLow,2422,2415,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FlyingMachine,2804,2805,decors,origine hors pack,7,4099668,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/FlyingMachine/bg.png | res/levels/FlyingMachine/main.png
+1,FlyingMachine,2804,2805,decors,pack,8,6861664,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_sil_1.png
+1,FlyingMachine,2804,2805,physique,origine hors pack,2,308880,res/levels/FlyingMachine/barBig.png | res/levels/FlyingMachine/barLittle.png
+1,FlyingMachine,2804,2805,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,FlyingMachine,2804,2805,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,FlyingMachine,2804,2805,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FlyingMachine,2804,2805,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FlyingMachine,2840,2835,decors,origine hors pack,7,4099668,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/FlyingMachine/bg.png | res/levels/FlyingMachine/main.png
+1,FlyingMachine,2840,2835,decors,pack,8,6861664,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_sil_1.png
+1,FlyingMachine,2840,2835,physique,origine hors pack,2,308880,res/levels/FlyingMachine/barBig.png | res/levels/FlyingMachine/barLittle.png
+1,FlyingMachine,2840,2835,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,FlyingMachine,2840,2835,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,FlyingMachine,2840,2835,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FlyingMachine,2840,2835,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FlyingMachine,2876,2880,decors,origine hors pack,7,4099668,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/FlyingMachine/bg.png | res/levels/FlyingMachine/main.png
+1,FlyingMachine,2876,2880,decors,pack,8,6861664,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_sil_1.png
+1,FlyingMachine,2876,2880,physique,origine hors pack,2,308880,res/levels/FlyingMachine/barBig.png | res/levels/FlyingMachine/barLittle.png
+1,FlyingMachine,2876,2880,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,FlyingMachine,2876,2880,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,FlyingMachine,2876,2880,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FlyingMachine,2876,2880,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FistyReachesOut,3450,3450,decors,origine hors pack,14,5951012,res/images/levelimages/blueBogTree.png | res/images/levelimages/gear2_256.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/FistyReachesOut/Fisty_arm.png | res/levels/FistyReachesOut/Fisty_arm_bg.png | res/levels/FistyReachesOut/Fisty_body.png | res/levels/FistyReachesOut/Fisty_body_bg.png | res/levels/FistyReachesOut/Fisty_eye.png | res/levels/FistyReachesOut/Fisty_eye_bg.png | res/levels/FistyReachesOut/Fisty_leg.png | res/levels/FistyReachesOut/Fisty_leg_bg.png | res/levels/FistyReachesOut/bg.png | res/levels/FistyReachesOut/platform.png
+1,FistyReachesOut,3450,3450,decors,pack,5,4044768,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,FistyReachesOut,3450,3450,particules,pack,4,121600,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,FistyReachesOut,3450,3450,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,FistyReachesOut,3450,3450,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,FistyReachesOut,3450,3450,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FistyReachesOut,3450,3450,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FistyReachesOut,3486,3480,decors,origine hors pack,14,5951012,res/images/levelimages/blueBogTree.png | res/images/levelimages/gear2_256.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/FistyReachesOut/Fisty_arm.png | res/levels/FistyReachesOut/Fisty_arm_bg.png | res/levels/FistyReachesOut/Fisty_body.png | res/levels/FistyReachesOut/Fisty_body_bg.png | res/levels/FistyReachesOut/Fisty_eye.png | res/levels/FistyReachesOut/Fisty_eye_bg.png | res/levels/FistyReachesOut/Fisty_leg.png | res/levels/FistyReachesOut/Fisty_leg_bg.png | res/levels/FistyReachesOut/bg.png | res/levels/FistyReachesOut/platform.png
+1,FistyReachesOut,3486,3480,decors,pack,5,4044768,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,FistyReachesOut,3486,3480,particules,pack,4,121600,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,FistyReachesOut,3486,3480,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,FistyReachesOut,3486,3480,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,FistyReachesOut,3486,3480,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FistyReachesOut,3486,3480,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,FistyReachesOut,3522,3525,decors,origine hors pack,14,5951012,res/images/levelimages/blueBogTree.png | res/images/levelimages/gear2_256.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/FistyReachesOut/Fisty_arm.png | res/levels/FistyReachesOut/Fisty_arm_bg.png | res/levels/FistyReachesOut/Fisty_body.png | res/levels/FistyReachesOut/Fisty_body_bg.png | res/levels/FistyReachesOut/Fisty_eye.png | res/levels/FistyReachesOut/Fisty_eye_bg.png | res/levels/FistyReachesOut/Fisty_leg.png | res/levels/FistyReachesOut/Fisty_leg_bg.png | res/levels/FistyReachesOut/bg.png | res/levels/FistyReachesOut/platform.png
+1,FistyReachesOut,3522,3525,decors,pack,5,4044768,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,FistyReachesOut,3522,3525,particules,pack,4,121600,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,FistyReachesOut,3522,3525,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,FistyReachesOut,3522,3525,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,FistyReachesOut,3522,3525,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,FistyReachesOut,3522,3525,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,ImpaleSticky,3963,3960,decors,origine hors pack,7,2955168,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/levels/ImpaleSticky/bg.png | res/levels/ImpaleSticky/main_bottom.png | res/levels/ImpaleSticky/main_mid.png | res/levels/ImpaleSticky/main_top.png
+1,ImpaleSticky,3963,3960,interface,origine hors pack,2,451760,res/images/exit_arrow.png | res/levels/ImpaleSticky/tutorialSign.fr.png
+1,ImpaleSticky,3963,3960,decors,pack,8,5095392,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_stripe1.png
+1,ImpaleSticky,3963,3960,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,ImpaleSticky,3963,3960,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,ImpaleSticky,3963,3960,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,ImpaleSticky,3963,3960,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,ImpaleSticky,3963,3960,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,ImpaleSticky,3999,4005,decors,origine hors pack,7,2955168,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/levels/ImpaleSticky/bg.png | res/levels/ImpaleSticky/main_bottom.png | res/levels/ImpaleSticky/main_mid.png | res/levels/ImpaleSticky/main_top.png
+1,ImpaleSticky,3999,4005,interface,origine hors pack,2,451760,res/images/exit_arrow.png | res/levels/ImpaleSticky/tutorialSign.fr.png
+1,ImpaleSticky,3999,4005,decors,pack,8,5095392,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_stripe1.png
+1,ImpaleSticky,3999,4005,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,ImpaleSticky,3999,4005,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,ImpaleSticky,3999,4005,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,ImpaleSticky,3999,4005,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,ImpaleSticky,3999,4005,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,ImpaleSticky,4035,4035,decors,origine hors pack,7,2955168,res/images/levelimages/gear1blur.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/levels/ImpaleSticky/bg.png | res/levels/ImpaleSticky/main_bottom.png | res/levels/ImpaleSticky/main_mid.png | res/levels/ImpaleSticky/main_top.png
+1,ImpaleSticky,4035,4035,interface,origine hors pack,3,713904,res/images/exit_arrow.png | res/levels/ImpaleSticky/tutorialSign.fr.png | res/movie/levelinfotransition_in/leafbunch.png
+1,ImpaleSticky,4035,4035,decors,pack,8,5095392,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/tree_stripe1.png
+1,ImpaleSticky,4035,4035,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,ImpaleSticky,4035,4035,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,ImpaleSticky,4035,4035,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,ImpaleSticky,4035,4035,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,ImpaleSticky,4035,4035,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,TowerOfGoo,4280,4275,decors,pack,11,9844096,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,TowerOfGoo,4280,4275,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,TowerOfGoo,4280,4275,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,TowerOfGoo,4280,4275,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,TowerOfGoo,4280,4275,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,TowerOfGoo,4280,4275,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,TowerOfGoo,4280,4275,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,TowerOfGoo,4316,4320,decors,pack,11,9844096,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,TowerOfGoo,4316,4320,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,TowerOfGoo,4316,4320,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,TowerOfGoo,4316,4320,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,TowerOfGoo,4316,4320,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,TowerOfGoo,4316,4320,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,TowerOfGoo,4316,4320,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,TowerOfGoo,4352,4350,decors,pack,11,9844096,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/sky_blue2a.png | res/images/levelimages/tree_stripe1.png
+1,TowerOfGoo,4352,4350,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,TowerOfGoo,4352,4350,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+1,TowerOfGoo,4352,4350,physique,pack,1,262144,res/balls/common/spring_goo.png
+1,TowerOfGoo,4352,4350,mobiles,pack,7,100624,res/balls/common/body.png | res/balls/generic/eye_glass_1.png | res/balls/generic/eye_glass_2.png | res/balls/generic/eye_glass_3.png | res/balls/generic/hilite16.png | res/balls/generic/hilite8.png | res/balls/generic/pupil1.png
+1,TowerOfGoo,4352,4350,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,TowerOfGoo,4352,4350,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Tumbler,4812,4815,decors,origine hors pack,4,1634272,res/images/levelimages/gear1blurGray.png | res/images/levelimages/signpostPole_gray.png | res/levels/Tumbler/Wheel01.png | res/levels/Tumbler/bg.png
+1,Tumbler,4812,4815,decors,pack,6,3366880,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,Tumbler,4812,4815,physique,origine hors pack,1,4194304,res/levels/Tumbler/Wheel00.png
+1,Tumbler,4812,4815,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,Tumbler,4812,4815,masques,origine hors pack,2,25988,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png
+1,Tumbler,4812,4815,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Tumbler,4812,4815,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Tumbler,4848,4845,decors,origine hors pack,4,1634272,res/images/levelimages/gear1blurGray.png | res/images/levelimages/signpostPole_gray.png | res/levels/Tumbler/Wheel01.png | res/levels/Tumbler/bg.png
+1,Tumbler,4848,4845,decors,pack,6,3366880,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,Tumbler,4848,4845,physique,origine hors pack,1,4194304,res/levels/Tumbler/Wheel00.png
+1,Tumbler,4848,4845,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,Tumbler,4848,4845,masques,origine hors pack,2,25988,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png
+1,Tumbler,4848,4845,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Tumbler,4848,4845,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Tumbler,4884,4890,decors,origine hors pack,4,1634272,res/images/levelimages/gear1blurGray.png | res/images/levelimages/signpostPole_gray.png | res/levels/Tumbler/Wheel01.png | res/levels/Tumbler/bg.png
+1,Tumbler,4884,4890,decors,pack,6,3366880,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,Tumbler,4884,4890,physique,origine hors pack,1,4194304,res/levels/Tumbler/Wheel00.png
+1,Tumbler,4884,4890,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,Tumbler,4884,4890,masques,origine hors pack,2,25988,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png
+1,Tumbler,4884,4890,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Tumbler,4884,4890,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,IvyTower,5265,5265,decors,origine hors pack,6,4198912,res/images/levelimages/grassBlack.png | res/images/levelimages/signpostPole_brown.png | res/levels/IvyTower/TowerLeft.png | res/levels/IvyTower/TowerRight.png | res/levels/IvyTower/bg.png | res/levels/IvyTower/ground.png
+1,IvyTower,5265,5265,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,IvyTower,5265,5265,decors,pack,6,6336352,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,IvyTower,5265,5265,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,IvyTower,5265,5265,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+1,IvyTower,5265,5265,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,IvyTower,5265,5265,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,IvyTower,5301,5295,decors,origine hors pack,6,4198912,res/images/levelimages/grassBlack.png | res/images/levelimages/signpostPole_brown.png | res/levels/IvyTower/TowerLeft.png | res/levels/IvyTower/TowerRight.png | res/levels/IvyTower/bg.png | res/levels/IvyTower/ground.png
+1,IvyTower,5301,5295,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,IvyTower,5301,5295,decors,pack,6,6336352,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,IvyTower,5301,5295,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,IvyTower,5301,5295,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+1,IvyTower,5301,5295,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,IvyTower,5301,5295,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,IvyTower,5337,5340,decors,origine hors pack,6,4198912,res/images/levelimages/grassBlack.png | res/images/levelimages/signpostPole_brown.png | res/levels/IvyTower/TowerLeft.png | res/levels/IvyTower/TowerRight.png | res/levels/IvyTower/bg.png | res/levels/IvyTower/ground.png
+1,IvyTower,5337,5340,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+1,IvyTower,5337,5340,decors,pack,6,6336352,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,IvyTower,5337,5340,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,IvyTower,5337,5340,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+1,IvyTower,5337,5340,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,IvyTower,5337,5340,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Chain,6043,6045,decors,origine hors pack,6,4341360,res/images/levelimages/signpostPole_brown.png | res/levels/Chain/bg.png | res/levels/Chain/cliffLeft.png | res/levels/Chain/cliffRight.png | res/levels/Chain/ground.png | res/levels/Chain/post.png
+1,Chain,6043,6045,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,Chain,6043,6045,physique,origine hors pack,1,447560,res/levels/Chain/head.png
+1,Chain,6043,6045,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,Chain,6043,6045,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,Chain,6043,6045,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Chain,6043,6045,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Chain,6079,6075,decors,origine hors pack,6,4341360,res/images/levelimages/signpostPole_brown.png | res/levels/Chain/bg.png | res/levels/Chain/cliffLeft.png | res/levels/Chain/cliffRight.png | res/levels/Chain/ground.png | res/levels/Chain/post.png
+1,Chain,6079,6075,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,Chain,6079,6075,physique,origine hors pack,1,447560,res/levels/Chain/head.png
+1,Chain,6079,6075,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,Chain,6079,6075,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,Chain,6079,6075,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Chain,6079,6075,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,Chain,6115,6120,decors,origine hors pack,6,4341360,res/images/levelimages/signpostPole_brown.png | res/levels/Chain/bg.png | res/levels/Chain/cliffLeft.png | res/levels/Chain/cliffRight.png | res/levels/Chain/ground.png | res/levels/Chain/post.png
+1,Chain,6115,6120,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+1,Chain,6115,6120,physique,origine hors pack,1,447560,res/levels/Chain/head.png
+1,Chain,6115,6120,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,Chain,6115,6120,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,Chain,6115,6120,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,Chain,6115,6120,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,OdeToBridgeBuilder,6827,6825,decors,origine hors pack,10,3158456,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/cliff.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/sky_pissorangestripes.png
+1,OdeToBridgeBuilder,6827,6825,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,OdeToBridgeBuilder,6827,6825,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,OdeToBridgeBuilder,6827,6825,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,OdeToBridgeBuilder,6827,6825,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,OdeToBridgeBuilder,6863,6870,decors,origine hors pack,10,3158456,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/cliff.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/sky_pissorangestripes.png
+1,OdeToBridgeBuilder,6863,6870,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,OdeToBridgeBuilder,6863,6870,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+1,OdeToBridgeBuilder,6863,6870,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,OdeToBridgeBuilder,6863,6870,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,OdeToBridgeBuilder,6899,6900,decors,origine hors pack,10,3158456,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/cliff.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/sky_pissorangestripes.png
+1,OdeToBridgeBuilder,6899,6900,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+1,OdeToBridgeBuilder,6899,6900,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+1,OdeToBridgeBuilder,6899,6900,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,OdeToBridgeBuilder,6899,6900,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+1,RegurgitationPumpingStation,7144,7140,decors,origine hors pack,8,2292872,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/RegurgitationPumpingStation/billboard1.png | res/levels/RegurgitationPumpingStation/stomachBg.png | res/levels/RegurgitationPumpingStation/stomach_bottom.png | res/levels/RegurgitationPumpingStation/stomach_left.png | res/levels/RegurgitationPumpingStation/stomach_right.png
+1,RegurgitationPumpingStation,7144,7140,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+1,RegurgitationPumpingStation,7144,7140,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+1,RegurgitationPumpingStation,7144,7140,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,RegurgitationPumpingStation,7144,7140,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,RegurgitationPumpingStation,7144,7140,polices,origine hors pack,1,2408448,res/fonts/wogSmall_2x.png
+1,RegurgitationPumpingStation,7180,7185,decors,origine hors pack,8,2292872,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/RegurgitationPumpingStation/billboard1.png | res/levels/RegurgitationPumpingStation/stomachBg.png | res/levels/RegurgitationPumpingStation/stomach_bottom.png | res/levels/RegurgitationPumpingStation/stomach_left.png | res/levels/RegurgitationPumpingStation/stomach_right.png
+1,RegurgitationPumpingStation,7180,7185,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+1,RegurgitationPumpingStation,7180,7185,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+1,RegurgitationPumpingStation,7180,7185,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,RegurgitationPumpingStation,7180,7185,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,RegurgitationPumpingStation,7180,7185,polices,origine hors pack,1,2408448,res/fonts/wogSmall_2x.png
+1,RegurgitationPumpingStation,7216,7215,decors,origine hors pack,8,2292872,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/RegurgitationPumpingStation/billboard1.png | res/levels/RegurgitationPumpingStation/stomachBg.png | res/levels/RegurgitationPumpingStation/stomach_bottom.png | res/levels/RegurgitationPumpingStation/stomach_left.png | res/levels/RegurgitationPumpingStation/stomach_right.png
+1,RegurgitationPumpingStation,7216,7215,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+1,RegurgitationPumpingStation,7216,7215,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+1,RegurgitationPumpingStation,7216,7215,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+1,RegurgitationPumpingStation,7216,7215,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+1,RegurgitationPumpingStation,7216,7215,polices,origine hors pack,1,2408448,res/fonts/wogSmall_2x.png
+2,Drool,1431,1425,decors,origine hors pack,6,3240404,res/images/levelimages/blackBogTree.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/Drool/bg.png | res/levels/Drool/main_02.png | res/levels/Drool/main_04.png
+2,Drool,1431,1425,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,Drool,1431,1425,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,Drool,1431,1425,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Drool,1431,1425,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,Drool,1431,1425,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Drool,1431,1425,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,Drool,1467,1470,decors,origine hors pack,6,3240404,res/images/levelimages/blackBogTree.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/Drool/bg.png | res/levels/Drool/main_02.png | res/levels/Drool/main_04.png
+2,Drool,1467,1470,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,Drool,1467,1470,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,Drool,1467,1470,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Drool,1467,1470,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,Drool,1467,1470,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Drool,1467,1470,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,Drool,1503,1500,decors,origine hors pack,6,3240404,res/images/levelimages/blackBogTree.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/Drool/bg.png | res/levels/Drool/main_02.png | res/levels/Drool/main_04.png
+2,Drool,1503,1500,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,Drool,1503,1500,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,Drool,1503,1500,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Drool,1503,1500,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,Drool,1503,1500,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Drool,1503,1500,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,FlyAwayLittleOnes,2149,2145,decors,origine hors pack,7,4880824,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/FlyAwayLittleOnes/bg.png | res/levels/FlyAwayLittleOnes/main_03.png | res/levels/FlyAwayLittleOnes/main_06.png | res/levels/FlyAwayLittleOnes/tongue.png
+2,FlyAwayLittleOnes,2149,2145,decors,pack,5,1432544,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,FlyAwayLittleOnes,2149,2145,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,FlyAwayLittleOnes,2149,2145,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,FlyAwayLittleOnes,2149,2145,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,FlyAwayLittleOnes,2149,2145,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,FlyAwayLittleOnes,2185,2190,decors,origine hors pack,7,4880824,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/FlyAwayLittleOnes/bg.png | res/levels/FlyAwayLittleOnes/main_03.png | res/levels/FlyAwayLittleOnes/main_06.png | res/levels/FlyAwayLittleOnes/tongue.png
+2,FlyAwayLittleOnes,2185,2190,decors,pack,5,1432544,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,FlyAwayLittleOnes,2185,2190,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,FlyAwayLittleOnes,2185,2190,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,FlyAwayLittleOnes,2185,2190,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,FlyAwayLittleOnes,2185,2190,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,FlyAwayLittleOnes,2221,2220,decors,origine hors pack,7,4880824,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/levels/FlyAwayLittleOnes/bg.png | res/levels/FlyAwayLittleOnes/main_03.png | res/levels/FlyAwayLittleOnes/main_06.png | res/levels/FlyAwayLittleOnes/tongue.png
+2,FlyAwayLittleOnes,2221,2220,decors,pack,5,1432544,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,FlyAwayLittleOnes,2221,2220,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,FlyAwayLittleOnes,2221,2220,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,FlyAwayLittleOnes,2221,2220,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,FlyAwayLittleOnes,2221,2220,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BlusteryDay,2662,2655,decors,origine hors pack,10,2020860,res/images/levelimages/signpostPole_brown.png | res/levels/BlusteryDay/bg.png | res/levels/BlusteryDay/bgHills.png | res/levels/BlusteryDay/leaf1.png | res/levels/BlusteryDay/main.png | res/levels/BlusteryDay/treeStick.png | res/levels/BlusteryDay/windmillBase.png | res/levels/BlusteryDay/windmillBaseBlur.png | res/levels/BlusteryDay/windmillPropeller.png | res/levels/BlusteryDay/windmillPropellerBlur.png
+2,BlusteryDay,2662,2655,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BlusteryDay,2662,2655,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BlusteryDay,2662,2655,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,BlusteryDay,2662,2655,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BlusteryDay,2662,2655,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BlusteryDay,2698,2700,decors,origine hors pack,10,2020860,res/images/levelimages/signpostPole_brown.png | res/levels/BlusteryDay/bg.png | res/levels/BlusteryDay/bgHills.png | res/levels/BlusteryDay/leaf1.png | res/levels/BlusteryDay/main.png | res/levels/BlusteryDay/treeStick.png | res/levels/BlusteryDay/windmillBase.png | res/levels/BlusteryDay/windmillBaseBlur.png | res/levels/BlusteryDay/windmillPropeller.png | res/levels/BlusteryDay/windmillPropellerBlur.png
+2,BlusteryDay,2698,2700,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BlusteryDay,2698,2700,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BlusteryDay,2698,2700,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,BlusteryDay,2698,2700,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BlusteryDay,2698,2700,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BlusteryDay,2734,2730,decors,origine hors pack,10,2020860,res/images/levelimages/signpostPole_brown.png | res/levels/BlusteryDay/bg.png | res/levels/BlusteryDay/bgHills.png | res/levels/BlusteryDay/leaf1.png | res/levels/BlusteryDay/main.png | res/levels/BlusteryDay/treeStick.png | res/levels/BlusteryDay/windmillBase.png | res/levels/BlusteryDay/windmillBaseBlur.png | res/levels/BlusteryDay/windmillPropeller.png | res/levels/BlusteryDay/windmillPropellerBlur.png
+2,BlusteryDay,2734,2730,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BlusteryDay,2734,2730,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BlusteryDay,2734,2730,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,BlusteryDay,2734,2730,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BlusteryDay,2734,2730,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,ImmigrationNaturalizationUnit,3272,3270,decors,pack,6,6550496,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+2,ImmigrationNaturalizationUnit,3272,3270,decors,origine hors pack,7,1807948,res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/ImmigrationNaturalizationUnit/groundBelow.png | res/levels/ImmigrationNaturalizationUnit/machineBg.png | res/levels/ImmigrationNaturalizationUnit/main5.png | res/levels/ImmigrationNaturalizationUnit/wheelHolder.png
+2,ImmigrationNaturalizationUnit,3272,3270,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,ImmigrationNaturalizationUnit,3272,3270,physique,origine hors pack,2,1115136,res/images/levelimages/MachineWheel1.png | res/levels/ImmigrationNaturalizationUnit/wheel3Arm.png
+2,ImmigrationNaturalizationUnit,3272,3270,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,ImmigrationNaturalizationUnit,3272,3270,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,ImmigrationNaturalizationUnit,3272,3270,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,ImmigrationNaturalizationUnit,3272,3270,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,ImmigrationNaturalizationUnit,3308,3315,decors,pack,6,6550496,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+2,ImmigrationNaturalizationUnit,3308,3315,decors,origine hors pack,7,1807948,res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/ImmigrationNaturalizationUnit/groundBelow.png | res/levels/ImmigrationNaturalizationUnit/machineBg.png | res/levels/ImmigrationNaturalizationUnit/main5.png | res/levels/ImmigrationNaturalizationUnit/wheelHolder.png
+2,ImmigrationNaturalizationUnit,3308,3315,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,ImmigrationNaturalizationUnit,3308,3315,physique,origine hors pack,2,1115136,res/images/levelimages/MachineWheel1.png | res/levels/ImmigrationNaturalizationUnit/wheel3Arm.png
+2,ImmigrationNaturalizationUnit,3308,3315,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,ImmigrationNaturalizationUnit,3308,3315,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,ImmigrationNaturalizationUnit,3308,3315,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,ImmigrationNaturalizationUnit,3308,3315,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,ImmigrationNaturalizationUnit,3344,3345,decors,pack,6,6550496,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+2,ImmigrationNaturalizationUnit,3344,3345,decors,origine hors pack,7,1807948,res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/ImmigrationNaturalizationUnit/groundBelow.png | res/levels/ImmigrationNaturalizationUnit/machineBg.png | res/levels/ImmigrationNaturalizationUnit/main5.png | res/levels/ImmigrationNaturalizationUnit/wheelHolder.png
+2,ImmigrationNaturalizationUnit,3344,3345,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,ImmigrationNaturalizationUnit,3344,3345,physique,origine hors pack,2,1115136,res/images/levelimages/MachineWheel1.png | res/levels/ImmigrationNaturalizationUnit/wheel3Arm.png
+2,ImmigrationNaturalizationUnit,3344,3345,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+2,ImmigrationNaturalizationUnit,3344,3345,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,ImmigrationNaturalizationUnit,3344,3345,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,ImmigrationNaturalizationUnit,3344,3345,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautySchool,3906,3900,decors,origine hors pack,9,3369664,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/levels/BeautySchool/bg.png | res/levels/BeautySchool/main_03.png | res/levels/BeautySchool/main_04.png | res/levels/BeautySchool/main_06.png | res/levels/BeautySchool/main_09.png | res/levels/BeautySchool/main_10.png
+2,BeautySchool,3906,3900,decors,pack,5,5454560,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,BeautySchool,3906,3900,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,BeautySchool,3906,3900,physique,origine hors pack,2,372100,res/images/levelimages/gearDetach.png | res/levels/BeautySchool/beautyStick.png
+2,BeautySchool,3906,3900,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BeautySchool,3906,3900,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,BeautySchool,3906,3900,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautySchool,3906,3900,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautySchool,3942,3945,decors,origine hors pack,9,3369664,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/levels/BeautySchool/bg.png | res/levels/BeautySchool/main_03.png | res/levels/BeautySchool/main_04.png | res/levels/BeautySchool/main_06.png | res/levels/BeautySchool/main_09.png | res/levels/BeautySchool/main_10.png
+2,BeautySchool,3942,3945,decors,pack,5,5454560,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,BeautySchool,3942,3945,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,BeautySchool,3942,3945,physique,origine hors pack,2,372100,res/images/levelimages/gearDetach.png | res/levels/BeautySchool/beautyStick.png
+2,BeautySchool,3942,3945,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BeautySchool,3942,3945,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,BeautySchool,3942,3945,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautySchool,3942,3945,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautySchool,3978,3975,decors,origine hors pack,9,3369664,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/levels/BeautySchool/bg.png | res/levels/BeautySchool/main_03.png | res/levels/BeautySchool/main_04.png | res/levels/BeautySchool/main_06.png | res/levels/BeautySchool/main_09.png | res/levels/BeautySchool/main_10.png
+2,BeautySchool,3978,3975,decors,pack,5,5454560,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,BeautySchool,3978,3975,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,BeautySchool,3978,3975,physique,origine hors pack,2,372100,res/images/levelimages/gearDetach.png | res/levels/BeautySchool/beautyStick.png
+2,BeautySchool,3978,3975,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BeautySchool,3978,3975,masques,origine hors pack,1,13924,res/balls/generic/shadowCircle59.png
+2,BeautySchool,3978,3975,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautySchool,3978,3975,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,VolcanicPercolatorDaySpa,4383,4380,decors,pack,6,3449568,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,VolcanicPercolatorDaySpa,4383,4380,decors,origine hors pack,10,3279408,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/VolcanicPercolatorDaySpa/main_l.png | res/levels/VolcanicPercolatorDaySpa/main_r.png | res/levels/VolcanicPercolatorDaySpa/prettyFlower.png | res/levels/VolcanicPercolatorDaySpa/weed.png
+2,VolcanicPercolatorDaySpa,4383,4380,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,VolcanicPercolatorDaySpa,4383,4380,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,VolcanicPercolatorDaySpa,4383,4380,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,VolcanicPercolatorDaySpa,4383,4380,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,VolcanicPercolatorDaySpa,4383,4380,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,VolcanicPercolatorDaySpa,4419,4425,decors,pack,6,3449568,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,VolcanicPercolatorDaySpa,4419,4425,decors,origine hors pack,10,3279408,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/VolcanicPercolatorDaySpa/main_l.png | res/levels/VolcanicPercolatorDaySpa/main_r.png | res/levels/VolcanicPercolatorDaySpa/prettyFlower.png | res/levels/VolcanicPercolatorDaySpa/weed.png
+2,VolcanicPercolatorDaySpa,4419,4425,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,VolcanicPercolatorDaySpa,4419,4425,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,VolcanicPercolatorDaySpa,4419,4425,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,VolcanicPercolatorDaySpa,4419,4425,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,VolcanicPercolatorDaySpa,4419,4425,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,VolcanicPercolatorDaySpa,4455,4455,decors,pack,6,3449568,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,VolcanicPercolatorDaySpa,4455,4455,decors,origine hors pack,10,3279408,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/VolcanicPercolatorDaySpa/main_l.png | res/levels/VolcanicPercolatorDaySpa/main_r.png | res/levels/VolcanicPercolatorDaySpa/prettyFlower.png | res/levels/VolcanicPercolatorDaySpa/weed.png
+2,VolcanicPercolatorDaySpa,4455,4455,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+2,VolcanicPercolatorDaySpa,4455,4455,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,VolcanicPercolatorDaySpa,4455,4455,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,VolcanicPercolatorDaySpa,4455,4455,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,VolcanicPercolatorDaySpa,4455,4455,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,LeapHole,4777,4770,decors,pack,12,10185824,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_stripe1.png
+2,LeapHole,4777,4770,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,LeapHole,4777,4770,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+2,LeapHole,4777,4770,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,LeapHole,4777,4770,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,LeapHole,4777,4770,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,LeapHole,4777,4770,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,LeapHole,4813,4815,decors,pack,12,10185824,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_stripe1.png
+2,LeapHole,4813,4815,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,LeapHole,4813,4815,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+2,LeapHole,4813,4815,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,LeapHole,4813,4815,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,LeapHole,4813,4815,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,LeapHole,4813,4815,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,LeapHole,4849,4845,decors,pack,12,10185824,res/images/levelimages/bush_fg1a.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/hill_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png | res/images/levelimages/tree_stripe1.png
+2,LeapHole,4849,4845,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+2,LeapHole,4849,4845,decors,origine hors pack,1,8832,res/images/levelimages/signpostPole_brown.png
+2,LeapHole,4849,4845,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,LeapHole,4849,4845,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,LeapHole,4849,4845,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,LeapHole,4849,4845,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,Whistler,5290,5295,decors,pack,7,7106400,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,Whistler,5290,5295,decors,origine hors pack,6,1849176,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/Whistler/platform.png | res/levels/Whistler/upper.png
+2,Whistler,5290,5295,physique,origine hors pack,1,131072,res/levels/Whistler/pipe.png
+2,Whistler,5290,5295,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Whistler,5290,5295,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,Whistler,5290,5295,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Whistler,5290,5295,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,Whistler,5326,5325,decors,pack,7,7106400,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,Whistler,5326,5325,decors,origine hors pack,6,1849176,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/Whistler/platform.png | res/levels/Whistler/upper.png
+2,Whistler,5326,5325,physique,origine hors pack,1,131072,res/levels/Whistler/pipe.png
+2,Whistler,5326,5325,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Whistler,5326,5325,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,Whistler,5326,5325,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Whistler,5326,5325,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,Whistler,5362,5355,decors,pack,7,7106400,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/bush_leafy_1b.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_blue2a.png
+2,Whistler,5362,5355,decors,origine hors pack,6,1849176,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/Whistler/platform.png | res/levels/Whistler/upper.png
+2,Whistler,5362,5355,physique,origine hors pack,1,131072,res/levels/Whistler/pipe.png
+2,Whistler,5362,5355,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,Whistler,5362,5355,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+2,Whistler,5362,5355,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,Whistler,5362,5355,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautyAndTheTentacle,6044,6045,decors,origine hors pack,9,2509312,res/images/levelimages/lf1.png | res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/BeautyAndTheTentacle/bg.png | res/levels/BeautyAndTheTentacle/post1.png | res/levels/BeautyAndTheTentacle/post2.png | res/levels/BeautyAndTheTentacle/wires2.png
+2,BeautyAndTheTentacle,6044,6045,decors,pack,4,3020768,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BeautyAndTheTentacle,6044,6045,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BeautyAndTheTentacle,6044,6045,masques,origine hors pack,2,276068,res/balls/generic/shadowCircle59.png | res/levels/BeautyAndTheTentacle/mask.png
+2,BeautyAndTheTentacle,6044,6045,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,BeautyAndTheTentacle,6044,6045,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautyAndTheTentacle,6044,6045,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautyAndTheTentacle,6080,6075,decors,origine hors pack,9,2509312,res/images/levelimages/lf1.png | res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/BeautyAndTheTentacle/bg.png | res/levels/BeautyAndTheTentacle/post1.png | res/levels/BeautyAndTheTentacle/post2.png | res/levels/BeautyAndTheTentacle/wires2.png
+2,BeautyAndTheTentacle,6080,6075,decors,pack,4,3020768,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BeautyAndTheTentacle,6080,6075,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,BeautyAndTheTentacle,6080,6075,masques,origine hors pack,2,276068,res/balls/generic/shadowCircle59.png | res/levels/BeautyAndTheTentacle/mask.png
+2,BeautyAndTheTentacle,6080,6075,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,BeautyAndTheTentacle,6080,6075,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautyAndTheTentacle,6080,6075,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,BeautyAndTheTentacle,6116,6120,decors,origine hors pack,9,2509312,res/images/levelimages/lf1.png | res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/BeautyAndTheTentacle/bg.png | res/levels/BeautyAndTheTentacle/post1.png | res/levels/BeautyAndTheTentacle/post2.png | res/levels/BeautyAndTheTentacle/wires2.png
+2,BeautyAndTheTentacle,6116,6120,decors,pack,4,3020768,res/images/levelimages/bgVeggies.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+2,BeautyAndTheTentacle,6116,6120,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+2,BeautyAndTheTentacle,6116,6120,masques,origine hors pack,2,276068,res/balls/generic/shadowCircle59.png | res/levels/BeautyAndTheTentacle/mask.png
+2,BeautyAndTheTentacle,6116,6120,physique,origine hors pack,1,122500,res/images/levelimages/gearDetach.png
+2,BeautyAndTheTentacle,6116,6120,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,BeautyAndTheTentacle,6116,6120,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,RedCarpet,6720,6720,decors,origine hors pack,18,5503072,res/images/levelimages/burst.png | res/images/levelimages/dirArrow1.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_gray.png | res/levels/RedCarpet/bg.png | res/levels/RedCarpet/lf.png | res/levels/RedCarpet/mainBg1.png | res/levels/RedCarpet/mainBg2.png | res/levels/RedCarpet/main_02.png | res/levels/RedCarpet/main_05.png | res/levels/RedCarpet/main_15.png | res/levels/RedCarpet/main_19.png | res/levels/RedCarpet/main_25.png | res/levels/RedCarpet/main_27.png
+2,RedCarpet,6720,6720,decors,pack,3,2333408,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/signpost_gray.png
+2,RedCarpet,6720,6720,physique,origine hors pack,4,1571288,res/levels/RedCarpet/geomFinger.png | res/levels/RedCarpet/lever.png | res/levels/RedCarpet/platform.png | res/levels/RedCarpet/redCarpet.png
+2,RedCarpet,6720,6720,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,RedCarpet,6720,6720,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+2,RedCarpet,6720,6720,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,RedCarpet,6720,6720,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,RedCarpet,6756,6750,decors,origine hors pack,18,5503072,res/images/levelimages/burst.png | res/images/levelimages/dirArrow1.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_gray.png | res/levels/RedCarpet/bg.png | res/levels/RedCarpet/lf.png | res/levels/RedCarpet/mainBg1.png | res/levels/RedCarpet/mainBg2.png | res/levels/RedCarpet/main_02.png | res/levels/RedCarpet/main_05.png | res/levels/RedCarpet/main_15.png | res/levels/RedCarpet/main_19.png | res/levels/RedCarpet/main_25.png | res/levels/RedCarpet/main_27.png
+2,RedCarpet,6756,6750,decors,pack,3,2333408,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/signpost_gray.png
+2,RedCarpet,6756,6750,physique,origine hors pack,4,1571288,res/levels/RedCarpet/geomFinger.png | res/levels/RedCarpet/lever.png | res/levels/RedCarpet/platform.png | res/levels/RedCarpet/redCarpet.png
+2,RedCarpet,6756,6750,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,RedCarpet,6756,6750,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+2,RedCarpet,6756,6750,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,RedCarpet,6756,6750,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,RedCarpet,6792,6795,decors,origine hors pack,18,5503072,res/images/levelimages/burst.png | res/images/levelimages/dirArrow1.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/signpostPole_gray.png | res/levels/RedCarpet/bg.png | res/levels/RedCarpet/lf.png | res/levels/RedCarpet/mainBg1.png | res/levels/RedCarpet/mainBg2.png | res/levels/RedCarpet/main_02.png | res/levels/RedCarpet/main_05.png | res/levels/RedCarpet/main_15.png | res/levels/RedCarpet/main_19.png | res/levels/RedCarpet/main_25.png | res/levels/RedCarpet/main_27.png
+2,RedCarpet,6792,6795,decors,pack,3,2333408,res/images/levelimages/lightShaft1.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/signpost_gray.png
+2,RedCarpet,6792,6795,physique,origine hors pack,4,1571288,res/levels/RedCarpet/geomFinger.png | res/levels/RedCarpet/lever.png | res/levels/RedCarpet/platform.png | res/levels/RedCarpet/redCarpet.png
+2,RedCarpet,6792,6795,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+2,RedCarpet,6792,6795,masques,origine hors pack,1,16384,res/balls/common_albino/glow.png
+2,RedCarpet,6792,6795,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,RedCarpet,6792,6795,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,GeneticSortingMachine,7308,7305,decors,origine hors pack,29,7624256,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/GeneticSortingMachine/bg.png | res/levels/GeneticSortingMachine/bg_lower.png | res/levels/GeneticSortingMachine/channel_12.png | res/levels/GeneticSortingMachine/channel_16.png | res/levels/GeneticSortingMachine/hairSeg.png | res/levels/GeneticSortingMachine/jet.png | res/levels/GeneticSortingMachine/main_15.png | res/levels/GeneticSortingMachine/main_17.png | res/levels/GeneticSortingMachine/main_21.png | res/levels/GeneticSortingMachine/main_24.png | res/levels/GeneticSortingMachine/main_27.png | res/levels/GeneticSortingMachine/main_30.png | res/levels/GeneticSortingMachine/main_35.png | res/levels/GeneticSortingMachine/main_38.png | res/levels/GeneticSortingMachine/main_41.png | res/levels/GeneticSortingMachine/main_44.png | res/levels/GeneticSortingMachine/main_47.png | res/levels/GeneticSortingMachine/main_52.png | res/levels/GeneticSortingMachine/main_53.png | res/levels/GeneticSortingMachine/main_55.png
+2,GeneticSortingMachine,7308,7305,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,GeneticSortingMachine,7308,7305,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,GeneticSortingMachine,7308,7305,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,GeneticSortingMachine,7308,7305,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,GeneticSortingMachine,7308,7305,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,GeneticSortingMachine,7344,7350,decors,origine hors pack,29,7624256,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/GeneticSortingMachine/bg.png | res/levels/GeneticSortingMachine/bg_lower.png | res/levels/GeneticSortingMachine/channel_12.png | res/levels/GeneticSortingMachine/channel_16.png | res/levels/GeneticSortingMachine/hairSeg.png | res/levels/GeneticSortingMachine/jet.png | res/levels/GeneticSortingMachine/main_15.png | res/levels/GeneticSortingMachine/main_17.png | res/levels/GeneticSortingMachine/main_21.png | res/levels/GeneticSortingMachine/main_24.png | res/levels/GeneticSortingMachine/main_27.png | res/levels/GeneticSortingMachine/main_30.png | res/levels/GeneticSortingMachine/main_35.png | res/levels/GeneticSortingMachine/main_38.png | res/levels/GeneticSortingMachine/main_41.png | res/levels/GeneticSortingMachine/main_44.png | res/levels/GeneticSortingMachine/main_47.png | res/levels/GeneticSortingMachine/main_52.png | res/levels/GeneticSortingMachine/main_53.png | res/levels/GeneticSortingMachine/main_55.png
+2,GeneticSortingMachine,7344,7350,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,GeneticSortingMachine,7344,7350,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,GeneticSortingMachine,7344,7350,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,GeneticSortingMachine,7344,7350,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,GeneticSortingMachine,7344,7350,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+2,GeneticSortingMachine,7380,7380,decors,origine hors pack,29,7624256,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearBallbuster.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/screw1.png | res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/spikeBlack_group.png | res/levels/GeneticSortingMachine/bg.png | res/levels/GeneticSortingMachine/bg_lower.png | res/levels/GeneticSortingMachine/channel_12.png | res/levels/GeneticSortingMachine/channel_16.png | res/levels/GeneticSortingMachine/hairSeg.png | res/levels/GeneticSortingMachine/jet.png | res/levels/GeneticSortingMachine/main_15.png | res/levels/GeneticSortingMachine/main_17.png | res/levels/GeneticSortingMachine/main_21.png | res/levels/GeneticSortingMachine/main_24.png | res/levels/GeneticSortingMachine/main_27.png | res/levels/GeneticSortingMachine/main_30.png | res/levels/GeneticSortingMachine/main_35.png | res/levels/GeneticSortingMachine/main_38.png | res/levels/GeneticSortingMachine/main_41.png | res/levels/GeneticSortingMachine/main_44.png | res/levels/GeneticSortingMachine/main_47.png | res/levels/GeneticSortingMachine/main_52.png | res/levels/GeneticSortingMachine/main_53.png | res/levels/GeneticSortingMachine/main_55.png
+2,GeneticSortingMachine,7380,7380,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+2,GeneticSortingMachine,7380,7380,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+2,GeneticSortingMachine,7380,7380,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+2,GeneticSortingMachine,7380,7380,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+2,GeneticSortingMachine,7380,7380,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,BurningMan,1341,1335,decors,origine hors pack,13,3077692,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/BurningMan/bg.png | res/levels/BurningMan/main_02.png | res/levels/BurningMan/main_04.png | res/levels/BurningMan/main_06.png | res/levels/BurningMan/main_07.png | res/levels/BurningMan/main_09.png | res/levels/BurningMan/main_12.png | res/levels/BurningMan/main_15.png
+3,BurningMan,1341,1335,decors,pack,4,1096672,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,BurningMan,1341,1335,physique,origine hors pack,1,524288,res/levels/BurningMan/blockhead.png
+3,BurningMan,1341,1335,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,BurningMan,1341,1335,mobiles,origine hors pack,1,65536,res/balls/BombMini/body.png
+3,BurningMan,1341,1335,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,BurningMan,1341,1335,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,BurningMan,1377,1380,decors,origine hors pack,13,3077692,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/BurningMan/bg.png | res/levels/BurningMan/main_02.png | res/levels/BurningMan/main_04.png | res/levels/BurningMan/main_06.png | res/levels/BurningMan/main_07.png | res/levels/BurningMan/main_09.png | res/levels/BurningMan/main_12.png | res/levels/BurningMan/main_15.png
+3,BurningMan,1377,1380,decors,pack,4,1096672,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,BurningMan,1377,1380,physique,origine hors pack,1,524288,res/levels/BurningMan/blockhead.png
+3,BurningMan,1377,1380,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,BurningMan,1377,1380,mobiles,origine hors pack,1,65536,res/balls/BombMini/body.png
+3,BurningMan,1377,1380,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,BurningMan,1377,1380,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,BurningMan,1413,1410,decors,origine hors pack,13,3077692,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/BurningMan/bg.png | res/levels/BurningMan/main_02.png | res/levels/BurningMan/main_04.png | res/levels/BurningMan/main_06.png | res/levels/BurningMan/main_07.png | res/levels/BurningMan/main_09.png | res/levels/BurningMan/main_12.png | res/levels/BurningMan/main_15.png
+3,BurningMan,1413,1410,decors,pack,4,1096672,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,BurningMan,1413,1410,physique,origine hors pack,1,524288,res/levels/BurningMan/blockhead.png
+3,BurningMan,1413,1410,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,BurningMan,1413,1410,mobiles,origine hors pack,1,65536,res/balls/BombMini/body.png
+3,BurningMan,1413,1410,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,BurningMan,1413,1410,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SecondHandSmoke,1897,1890,decors,origine hors pack,8,3302016,res/images/levelimages/bgVeggiesWarm.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/SecondHandSmoke/bg.png | res/levels/SecondHandSmoke/hbg2.png | res/levels/SecondHandSmoke/hfg2.png | res/levels/SecondHandSmoke/match.png | res/levels/SecondHandSmoke/stacks.png
+3,SecondHandSmoke,1897,1890,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,SecondHandSmoke,1897,1890,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,SecondHandSmoke,1897,1890,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,SecondHandSmoke,1897,1890,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SecondHandSmoke,1897,1890,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SecondHandSmoke,1933,1935,decors,origine hors pack,8,3302016,res/images/levelimages/bgVeggiesWarm.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/SecondHandSmoke/bg.png | res/levels/SecondHandSmoke/hbg2.png | res/levels/SecondHandSmoke/hfg2.png | res/levels/SecondHandSmoke/match.png | res/levels/SecondHandSmoke/stacks.png
+3,SecondHandSmoke,1933,1935,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,SecondHandSmoke,1933,1935,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,SecondHandSmoke,1933,1935,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,SecondHandSmoke,1933,1935,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SecondHandSmoke,1933,1935,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SecondHandSmoke,1969,1965,decors,origine hors pack,8,3302016,res/images/levelimages/bgVeggiesWarm.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_gray.png | res/levels/SecondHandSmoke/bg.png | res/levels/SecondHandSmoke/hbg2.png | res/levels/SecondHandSmoke/hfg2.png | res/levels/SecondHandSmoke/match.png | res/levels/SecondHandSmoke/stacks.png
+3,SecondHandSmoke,1969,1965,decors,pack,7,1615840,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_gray.png
+3,SecondHandSmoke,1969,1965,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,SecondHandSmoke,1969,1965,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,SecondHandSmoke,1969,1965,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SecondHandSmoke,1969,1965,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,MistysLongBonyRoad,2659,2655,decors,origine hors pack,11,3479636,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/levels/MistysLongBonyRoad/Misty_arm.png | res/levels/MistysLongBonyRoad/Misty_body.png | res/levels/MistysLongBonyRoad/Misty_leg.png | res/levels/MistysLongBonyRoad/bg.png | res/levels/MistysLongBonyRoad/bgFisty.png | res/levels/MistysLongBonyRoad/main_02.png | res/levels/MistysLongBonyRoad/main_07.png | res/levels/MistysLongBonyRoad/mistyBg.png
+3,MistysLongBonyRoad,2659,2655,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,MistysLongBonyRoad,2659,2655,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,MistysLongBonyRoad,2659,2655,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,MistysLongBonyRoad,2659,2655,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,MistysLongBonyRoad,2659,2655,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,MistysLongBonyRoad,2695,2700,decors,origine hors pack,11,3479636,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/levels/MistysLongBonyRoad/Misty_arm.png | res/levels/MistysLongBonyRoad/Misty_body.png | res/levels/MistysLongBonyRoad/Misty_leg.png | res/levels/MistysLongBonyRoad/bg.png | res/levels/MistysLongBonyRoad/bgFisty.png | res/levels/MistysLongBonyRoad/main_02.png | res/levels/MistysLongBonyRoad/main_07.png | res/levels/MistysLongBonyRoad/mistyBg.png
+3,MistysLongBonyRoad,2695,2700,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,MistysLongBonyRoad,2695,2700,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,MistysLongBonyRoad,2695,2700,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,MistysLongBonyRoad,2695,2700,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,MistysLongBonyRoad,2695,2700,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,MistysLongBonyRoad,2731,2730,decors,origine hors pack,11,3479636,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/levels/MistysLongBonyRoad/Misty_arm.png | res/levels/MistysLongBonyRoad/Misty_body.png | res/levels/MistysLongBonyRoad/Misty_leg.png | res/levels/MistysLongBonyRoad/bg.png | res/levels/MistysLongBonyRoad/bgFisty.png | res/levels/MistysLongBonyRoad/main_02.png | res/levels/MistysLongBonyRoad/main_07.png | res/levels/MistysLongBonyRoad/mistyBg.png
+3,MistysLongBonyRoad,2731,2730,decors,pack,4,1259488,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,MistysLongBonyRoad,2731,2730,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,MistysLongBonyRoad,2731,2730,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,MistysLongBonyRoad,2731,2730,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,MistysLongBonyRoad,2731,2730,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,ThirdWheel,3334,3330,decors,origine hors pack,13,5114128,res/images/levelimages/gear1black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wheel2black.png | res/levels/ThirdWheel/bg.png | res/levels/ThirdWheel/lever.png | res/levels/ThirdWheel/main_05.png | res/levels/ThirdWheel/main_07.png | res/levels/ThirdWheel/main_09.png | res/levels/ThirdWheel/main_10.png | res/levels/ThirdWheel/main_12.png | res/levels/ThirdWheel/mainbg.png | res/levels/ThirdWheel/wires1.png
+3,ThirdWheel,3334,3330,decors,pack,6,5979104,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,ThirdWheel,3334,3330,physique,origine hors pack,1,262144,res/levels/ThirdWheel/wheel3.png
+3,ThirdWheel,3334,3330,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,ThirdWheel,3334,3330,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,ThirdWheel,3334,3330,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,ThirdWheel,3370,3375,decors,origine hors pack,13,5114128,res/images/levelimages/gear1black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wheel2black.png | res/levels/ThirdWheel/bg.png | res/levels/ThirdWheel/lever.png | res/levels/ThirdWheel/main_05.png | res/levels/ThirdWheel/main_07.png | res/levels/ThirdWheel/main_09.png | res/levels/ThirdWheel/main_10.png | res/levels/ThirdWheel/main_12.png | res/levels/ThirdWheel/mainbg.png | res/levels/ThirdWheel/wires1.png
+3,ThirdWheel,3370,3375,decors,pack,6,5979104,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,ThirdWheel,3370,3375,physique,origine hors pack,1,262144,res/levels/ThirdWheel/wheel3.png
+3,ThirdWheel,3370,3375,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,ThirdWheel,3370,3375,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,ThirdWheel,3370,3375,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,ThirdWheel,3406,3405,decors,origine hors pack,13,5114128,res/images/levelimages/gear1black.png | res/images/levelimages/lf1.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wheel2black.png | res/levels/ThirdWheel/bg.png | res/levels/ThirdWheel/lever.png | res/levels/ThirdWheel/main_05.png | res/levels/ThirdWheel/main_07.png | res/levels/ThirdWheel/main_09.png | res/levels/ThirdWheel/main_10.png | res/levels/ThirdWheel/main_12.png | res/levels/ThirdWheel/mainbg.png | res/levels/ThirdWheel/wires1.png
+3,ThirdWheel,3406,3405,decors,pack,6,5979104,res/images/levelimages/bgVeggies.png | res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,ThirdWheel,3406,3405,physique,origine hors pack,1,262144,res/levels/ThirdWheel/wheel3.png
+3,ThirdWheel,3406,3405,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,ThirdWheel,3406,3405,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,ThirdWheel,3406,3405,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,WaterLock,3878,3885,decors,pack,6,2318304,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+3,WaterLock,3878,3885,decors,origine hors pack,8,1563264,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_brown.png | res/levels/WaterLock/fakewater.png | res/levels/WaterLock/pipe.png
+3,WaterLock,3878,3885,physique,origine hors pack,1,1048576,res/levels/WaterLock/main.png
+3,WaterLock,3878,3885,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,WaterLock,3878,3885,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,WaterLock,3878,3885,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,WaterLock,3878,3885,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,WaterLock,3914,3915,decors,pack,6,2318304,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+3,WaterLock,3914,3915,decors,origine hors pack,8,1563264,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_brown.png | res/levels/WaterLock/fakewater.png | res/levels/WaterLock/pipe.png
+3,WaterLock,3914,3915,physique,origine hors pack,1,1048576,res/levels/WaterLock/main.png
+3,WaterLock,3914,3915,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,WaterLock,3914,3915,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,WaterLock,3914,3915,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,WaterLock,3914,3915,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,WaterLock,3950,3945,decors,pack,6,2318304,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png | res/images/levelimages/sky_pissyellowstripes.png
+3,WaterLock,3950,3945,decors,origine hors pack,8,1563264,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/lf1.png | res/images/levelimages/momBbOrng.png | res/images/levelimages/momBbPolesOrng.png | res/images/levelimages/moon_orange.png | res/images/levelimages/signpostPole_brown.png | res/levels/WaterLock/fakewater.png | res/levels/WaterLock/pipe.png
+3,WaterLock,3950,3945,physique,origine hors pack,1,1048576,res/levels/WaterLock/main.png
+3,WaterLock,3950,3945,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,WaterLock,3950,3945,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,WaterLock,3950,3945,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,WaterLock,3950,3945,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SuperFuseChallengeTime,4788,4785,decors,origine hors pack,9,2166464,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/SuperFuseChallengeTime/bg.png | res/levels/SuperFuseChallengeTime/bone.png | res/levels/SuperFuseChallengeTime/main.png | res/levels/SuperFuseChallengeTime/mainBg.png | res/levels/SuperFuseChallengeTime/wheel.png
+3,SuperFuseChallengeTime,4788,4785,decors,pack,5,755424,res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+3,SuperFuseChallengeTime,4788,4785,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,SuperFuseChallengeTime,4788,4785,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,SuperFuseChallengeTime,4788,4785,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SuperFuseChallengeTime,4788,4785,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SuperFuseChallengeTime,4824,4830,decors,origine hors pack,9,2166464,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/SuperFuseChallengeTime/bg.png | res/levels/SuperFuseChallengeTime/bone.png | res/levels/SuperFuseChallengeTime/main.png | res/levels/SuperFuseChallengeTime/mainBg.png | res/levels/SuperFuseChallengeTime/wheel.png
+3,SuperFuseChallengeTime,4824,4830,decors,pack,5,755424,res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+3,SuperFuseChallengeTime,4824,4830,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,SuperFuseChallengeTime,4824,4830,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,SuperFuseChallengeTime,4824,4830,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SuperFuseChallengeTime,4824,4830,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,SuperFuseChallengeTime,4860,4860,decors,origine hors pack,9,2166464,res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud1.png | res/levels/SuperFuseChallengeTime/bg.png | res/levels/SuperFuseChallengeTime/bone.png | res/levels/SuperFuseChallengeTime/main.png | res/levels/SuperFuseChallengeTime/mainBg.png | res/levels/SuperFuseChallengeTime/wheel.png
+3,SuperFuseChallengeTime,4860,4860,decors,pack,5,755424,res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_brown.png
+3,SuperFuseChallengeTime,4860,4860,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+3,SuperFuseChallengeTime,4860,4860,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,SuperFuseChallengeTime,4860,4860,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,SuperFuseChallengeTime,4860,4860,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,UpperShaft,5541,5535,decors,origine hors pack,14,3260692,res/images/levelimages/gear1blur.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/lightShaft_sepia.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/spikeGray_group.png | res/images/levelimages/wheel1black.png | res/levels/UpperShaft/bg.png | res/levels/UpperShaft/blackCover.png | res/levels/UpperShaft/main_01.png | res/levels/UpperShaft/main_03.png | res/levels/UpperShaft/main_04.png | res/levels/UpperShaft/main_06.png | res/levels/UpperShaft/rafter.png
+3,UpperShaft,5541,5535,decors,pack,2,860416,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png
+3,UpperShaft,5541,5535,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,UpperShaft,5541,5535,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,UpperShaft,5541,5535,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,UpperShaft,5541,5535,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,UpperShaft,5577,5580,decors,origine hors pack,14,3260692,res/images/levelimages/gear1blur.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/lightShaft_sepia.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/spikeGray_group.png | res/images/levelimages/wheel1black.png | res/levels/UpperShaft/bg.png | res/levels/UpperShaft/blackCover.png | res/levels/UpperShaft/main_01.png | res/levels/UpperShaft/main_03.png | res/levels/UpperShaft/main_04.png | res/levels/UpperShaft/main_06.png | res/levels/UpperShaft/rafter.png
+3,UpperShaft,5577,5580,decors,pack,2,860416,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png
+3,UpperShaft,5577,5580,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,UpperShaft,5577,5580,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,UpperShaft,5577,5580,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,UpperShaft,5577,5580,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,UpperShaft,5613,5610,decors,origine hors pack,14,3260692,res/images/levelimages/gear1blur.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/lightShaft_sepia.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/spikeGray_group.png | res/images/levelimages/wheel1black.png | res/levels/UpperShaft/bg.png | res/levels/UpperShaft/blackCover.png | res/levels/UpperShaft/main_01.png | res/levels/UpperShaft/main_03.png | res/levels/UpperShaft/main_04.png | res/levels/UpperShaft/main_06.png | res/levels/UpperShaft/rafter.png
+3,UpperShaft,5613,5610,decors,pack,2,860416,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_horiz.png
+3,UpperShaft,5613,5610,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+3,UpperShaft,5613,5610,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,UpperShaft,5613,5610,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,UpperShaft,5613,5610,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,YouHaveToExplodeTheHead,6097,6090,decors,origine hors pack,8,2290436,res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/levels/YouHaveToExplodeTheHead/b1.png | res/levels/YouHaveToExplodeTheHead/b2.png | res/levels/YouHaveToExplodeTheHead/bg.png | res/levels/YouHaveToExplodeTheHead/body.png | res/levels/YouHaveToExplodeTheHead/main.png
+3,YouHaveToExplodeTheHead,6097,6090,decors,pack,6,1442784,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,YouHaveToExplodeTheHead,6097,6090,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,YouHaveToExplodeTheHead,6097,6090,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,YouHaveToExplodeTheHead,6097,6090,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,YouHaveToExplodeTheHead,6133,6135,decors,origine hors pack,8,2290436,res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/levels/YouHaveToExplodeTheHead/b1.png | res/levels/YouHaveToExplodeTheHead/b2.png | res/levels/YouHaveToExplodeTheHead/bg.png | res/levels/YouHaveToExplodeTheHead/body.png | res/levels/YouHaveToExplodeTheHead/main.png
+3,YouHaveToExplodeTheHead,6133,6135,decors,pack,6,1442784,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,YouHaveToExplodeTheHead,6133,6135,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,YouHaveToExplodeTheHead,6133,6135,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,YouHaveToExplodeTheHead,6133,6135,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,YouHaveToExplodeTheHead,6169,6165,decors,origine hors pack,8,2290436,res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/levels/YouHaveToExplodeTheHead/b1.png | res/levels/YouHaveToExplodeTheHead/b2.png | res/levels/YouHaveToExplodeTheHead/bg.png | res/levels/YouHaveToExplodeTheHead/body.png | res/levels/YouHaveToExplodeTheHead/main.png
+3,YouHaveToExplodeTheHead,6169,6165,decors,pack,6,1442784,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+3,YouHaveToExplodeTheHead,6169,6165,masques,origine hors pack,3,39912,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+3,YouHaveToExplodeTheHead,6169,6165,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,YouHaveToExplodeTheHead,6169,6165,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,IncinerationDestination,7103,7110,decors,origine hors pack,14,5430908,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_gray.png | res/levels/IncinerationDestination/bg.png | res/levels/IncinerationDestination/garbage1.png | res/levels/IncinerationDestination/main_04.png | res/levels/IncinerationDestination/main_09.png | res/levels/IncinerationDestination/main_10.png | res/levels/IncinerationDestination/main_12.png | res/levels/IncinerationDestination/mainbg_1.png
+3,IncinerationDestination,7103,7110,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_gray.png
+3,IncinerationDestination,7103,7110,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,IncinerationDestination,7103,7110,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,IncinerationDestination,7103,7110,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,IncinerationDestination,7139,7140,decors,origine hors pack,14,5430908,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_gray.png | res/levels/IncinerationDestination/bg.png | res/levels/IncinerationDestination/garbage1.png | res/levels/IncinerationDestination/main_04.png | res/levels/IncinerationDestination/main_09.png | res/levels/IncinerationDestination/main_10.png | res/levels/IncinerationDestination/main_12.png | res/levels/IncinerationDestination/mainbg_1.png
+3,IncinerationDestination,7139,7140,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_gray.png
+3,IncinerationDestination,7139,7140,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,IncinerationDestination,7139,7140,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,IncinerationDestination,7139,7140,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,IncinerationDestination,7175,7170,decors,origine hors pack,14,5430908,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gearDistant.png | res/images/levelimages/lf2.png | res/images/levelimages/pipeCap_closed_Beauty.png | res/images/levelimages/pipe_horiz_Beauty.png | res/images/levelimages/signpostPole_gray.png | res/levels/IncinerationDestination/bg.png | res/levels/IncinerationDestination/garbage1.png | res/levels/IncinerationDestination/main_04.png | res/levels/IncinerationDestination/main_09.png | res/levels/IncinerationDestination/main_10.png | res/levels/IncinerationDestination/main_12.png | res/levels/IncinerationDestination/mainbg_1.png
+3,IncinerationDestination,7175,7170,decors,pack,4,582368,res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/signpost_gray.png
+3,IncinerationDestination,7175,7170,masques,origine hors pack,2,30308,res/balls/common_albino/glow.png | res/balls/generic/shadowCircle59.png
+3,IncinerationDestination,7175,7170,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,IncinerationDestination,7175,7170,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+3,ProductLauncher,7496,7500,decors,origine hors pack,8,3584128,res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/levels/ProductLauncher/buildingLeft.png | res/levels/ProductLauncher/container.png | res/levels/ProductLauncher/distance.png | res/levels/ProductLauncher/fuelLine2.png | res/levels/ProductLauncher/fuelLineBg.png | res/levels/ProductLauncher/stacks.png
+3,ProductLauncher,7496,7500,physique,origine hors pack,2,2219652,res/images/levelimages/gearDetach.png | res/levels/ProductLauncher/zlauncher.png
+3,ProductLauncher,7496,7500,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+3,ProductLauncher,7496,7500,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+3,ProductLauncher,7496,7500,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,ProductLauncher,7532,7530,decors,origine hors pack,8,3584128,res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/levels/ProductLauncher/buildingLeft.png | res/levels/ProductLauncher/container.png | res/levels/ProductLauncher/distance.png | res/levels/ProductLauncher/fuelLine2.png | res/levels/ProductLauncher/fuelLineBg.png | res/levels/ProductLauncher/stacks.png
+3,ProductLauncher,7532,7530,physique,origine hors pack,2,2219652,res/images/levelimages/gearDetach.png | res/levels/ProductLauncher/zlauncher.png
+3,ProductLauncher,7532,7530,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+3,ProductLauncher,7532,7530,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+3,ProductLauncher,7532,7530,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+3,ProductLauncher,7568,7560,decors,origine hors pack,8,3584128,res/images/levelimages/sign_yield.png | res/images/levelimages/signpostPole_brown.png | res/levels/ProductLauncher/buildingLeft.png | res/levels/ProductLauncher/container.png | res/levels/ProductLauncher/distance.png | res/levels/ProductLauncher/fuelLine2.png | res/levels/ProductLauncher/fuelLineBg.png | res/levels/ProductLauncher/stacks.png
+3,ProductLauncher,7568,7560,physique,origine hors pack,2,2219652,res/images/levelimages/gearDetach.png | res/levels/ProductLauncher/zlauncher.png
+3,ProductLauncher,7568,7560,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+3,ProductLauncher,7568,7560,decors,pack,1,63200,res/images/levelimages/signpost_brown.png
+3,ProductLauncher,7568,7560,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,HelloWorld,1577,1575,decors,origine hors pack,12,3599720,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/HelloWorld/bg.png | res/levels/HelloWorld/main1.png | res/levels/HelloWorld/main2.png
+4,HelloWorld,1577,1575,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,HelloWorld,1577,1575,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,HelloWorld,1577,1575,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,HelloWorld,1613,1620,decors,origine hors pack,12,3599720,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/HelloWorld/bg.png | res/levels/HelloWorld/main1.png | res/levels/HelloWorld/main2.png
+4,HelloWorld,1613,1620,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,HelloWorld,1613,1620,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,HelloWorld,1613,1620,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,HelloWorld,1649,1650,decors,origine hors pack,12,3599720,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/HelloWorld/bg.png | res/levels/HelloWorld/main1.png | res/levels/HelloWorld/main2.png
+4,HelloWorld,1649,1650,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+4,HelloWorld,1649,1650,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,HelloWorld,1649,1650,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,BulletinBoardSystem,2331,2325,decors,origine hors pack,19,4522624,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/BulletinBoardSystem/bg.png | res/levels/BulletinBoardSystem/main_02.png | res/levels/BulletinBoardSystem/main_03.png | res/levels/BulletinBoardSystem/main_04.png | res/levels/BulletinBoardSystem/main_09.png | res/levels/BulletinBoardSystem/main_12.png | res/levels/BulletinBoardSystem/main_15.png | res/levels/BulletinBoardSystem/main_18.png | res/levels/BulletinBoardSystem/main_19.png | res/levels/BulletinBoardSystem/pupil.png
+4,BulletinBoardSystem,2331,2325,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,BulletinBoardSystem,2331,2325,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,BulletinBoardSystem,2331,2325,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,BulletinBoardSystem,2367,2370,decors,origine hors pack,19,4522624,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/BulletinBoardSystem/bg.png | res/levels/BulletinBoardSystem/main_02.png | res/levels/BulletinBoardSystem/main_03.png | res/levels/BulletinBoardSystem/main_04.png | res/levels/BulletinBoardSystem/main_09.png | res/levels/BulletinBoardSystem/main_12.png | res/levels/BulletinBoardSystem/main_15.png | res/levels/BulletinBoardSystem/main_18.png | res/levels/BulletinBoardSystem/main_19.png | res/levels/BulletinBoardSystem/pupil.png
+4,BulletinBoardSystem,2367,2370,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,BulletinBoardSystem,2367,2370,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,BulletinBoardSystem,2367,2370,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,BulletinBoardSystem,2403,2400,decors,origine hors pack,19,4522624,res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/BulletinBoardSystem/bg.png | res/levels/BulletinBoardSystem/main_02.png | res/levels/BulletinBoardSystem/main_03.png | res/levels/BulletinBoardSystem/main_04.png | res/levels/BulletinBoardSystem/main_09.png | res/levels/BulletinBoardSystem/main_12.png | res/levels/BulletinBoardSystem/main_15.png | res/levels/BulletinBoardSystem/main_18.png | res/levels/BulletinBoardSystem/main_19.png | res/levels/BulletinBoardSystem/pupil.png
+4,BulletinBoardSystem,2403,2400,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,BulletinBoardSystem,2403,2400,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,BulletinBoardSystem,2403,2400,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GrapeVineVirus,2767,2760,decors,origine hors pack,12,1811392,res/images/levelimages/OCD_flagIsh.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ishr_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/levels/GrapeVineVirus/bg.png | res/levels/GrapeVineVirus/main_04.png | res/levels/GrapeVineVirus/main_07.png | res/levels/GrapeVineVirus/sign.png
+4,GrapeVineVirus,2767,2760,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GrapeVineVirus,2767,2760,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GrapeVineVirus,2803,2805,decors,origine hors pack,12,1811392,res/images/levelimages/OCD_flagIsh.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ishr_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/levels/GrapeVineVirus/bg.png | res/levels/GrapeVineVirus/main_04.png | res/levels/GrapeVineVirus/main_07.png | res/levels/GrapeVineVirus/sign.png
+4,GrapeVineVirus,2803,2805,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GrapeVineVirus,2803,2805,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GrapeVineVirus,2839,2835,decors,origine hors pack,12,1811392,res/images/levelimages/OCD_flagIsh.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_gearblur.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ishr_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/levels/GrapeVineVirus/bg.png | res/levels/GrapeVineVirus/main_04.png | res/levels/GrapeVineVirus/main_07.png | res/levels/GrapeVineVirus/sign.png
+4,GrapeVineVirus,2839,2835,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GrapeVineVirus,2839,2835,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GraphicProcessingUnit,3700,3705,decors,origine hors pack,16,1967616,res/images/levelimages/ish_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tr_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/GraphicProcessingUnit/bg.png | res/levels/GraphicProcessingUnit/boygirl.png | res/levels/GraphicProcessingUnit/bushes.png | res/levels/GraphicProcessingUnit/clouds.png | res/levels/GraphicProcessingUnit/glass.png | res/levels/GraphicProcessingUnit/layer.png | res/levels/GraphicProcessingUnit/main.png | res/levels/GraphicProcessingUnit/platform.png | res/levels/GraphicProcessingUnit/swirlmist.png | res/levels/GraphicProcessingUnit/trees.png
+4,GraphicProcessingUnit,3700,3705,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,GraphicProcessingUnit,3700,3705,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GraphicProcessingUnit,3700,3705,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GraphicProcessingUnit,3736,3735,decors,origine hors pack,16,1967616,res/images/levelimages/ish_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tr_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/GraphicProcessingUnit/bg.png | res/levels/GraphicProcessingUnit/boygirl.png | res/levels/GraphicProcessingUnit/bushes.png | res/levels/GraphicProcessingUnit/clouds.png | res/levels/GraphicProcessingUnit/glass.png | res/levels/GraphicProcessingUnit/layer.png | res/levels/GraphicProcessingUnit/main.png | res/levels/GraphicProcessingUnit/platform.png | res/levels/GraphicProcessingUnit/swirlmist.png | res/levels/GraphicProcessingUnit/trees.png
+4,GraphicProcessingUnit,3736,3735,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,GraphicProcessingUnit,3736,3735,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GraphicProcessingUnit,3736,3735,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GraphicProcessingUnit,3772,3765,decors,origine hors pack,16,1967616,res/images/levelimages/ish_gearblur.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_tr_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/levels/GraphicProcessingUnit/bg.png | res/levels/GraphicProcessingUnit/boygirl.png | res/levels/GraphicProcessingUnit/bushes.png | res/levels/GraphicProcessingUnit/clouds.png | res/levels/GraphicProcessingUnit/glass.png | res/levels/GraphicProcessingUnit/layer.png | res/levels/GraphicProcessingUnit/main.png | res/levels/GraphicProcessingUnit/platform.png | res/levels/GraphicProcessingUnit/swirlmist.png | res/levels/GraphicProcessingUnit/trees.png
+4,GraphicProcessingUnit,3772,3765,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,GraphicProcessingUnit,3772,3765,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GraphicProcessingUnit,3772,3765,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,RoadBlocks,4496,4500,decors,origine hors pack,6,3670544,res/images/levelimages/gear1blur.png | res/levels/RoadBlocks/bg.png | res/levels/RoadBlocks/lf1.png | res/levels/RoadBlocks/pl.png | res/levels/RoadBlocks/pm.png | res/levels/RoadBlocks/pr.png
+4,RoadBlocks,4496,4500,decors,pack,7,1888512,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png
+4,RoadBlocks,4496,4500,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,RoadBlocks,4496,4500,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,RoadBlocks,4496,4500,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,RoadBlocks,4532,4530,decors,origine hors pack,6,3670544,res/images/levelimages/gear1blur.png | res/levels/RoadBlocks/bg.png | res/levels/RoadBlocks/lf1.png | res/levels/RoadBlocks/pl.png | res/levels/RoadBlocks/pm.png | res/levels/RoadBlocks/pr.png
+4,RoadBlocks,4532,4530,decors,pack,7,1888512,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png
+4,RoadBlocks,4532,4530,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,RoadBlocks,4532,4530,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,RoadBlocks,4532,4530,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,RoadBlocks,4568,4575,decors,origine hors pack,6,3670544,res/images/levelimages/gear1blur.png | res/levels/RoadBlocks/bg.png | res/levels/RoadBlocks/lf1.png | res/levels/RoadBlocks/pl.png | res/levels/RoadBlocks/pm.png | res/levels/RoadBlocks/pr.png
+4,RoadBlocks,4568,4575,decors,pack,7,1888512,res/images/levelimages/bush_fg1a.png | res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_bend_br.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_bend_tr.png | res/images/levelimages/pipe_horiz.png
+4,RoadBlocks,4568,4575,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+4,RoadBlocks,4568,4575,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,RoadBlocks,4568,4575,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GracefulFailure,5370,5370,decors,origine hors pack,3,1296440,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/stormCloud1.png | res/levels/GracefulFailure/bg.png
+4,GracefulFailure,5370,5370,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png
+4,GracefulFailure,5370,5370,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,GracefulFailure,5370,5370,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+4,GracefulFailure,5370,5370,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GracefulFailure,5370,5370,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GracefulFailure,5406,5400,decors,origine hors pack,3,1296440,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/stormCloud1.png | res/levels/GracefulFailure/bg.png
+4,GracefulFailure,5406,5400,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png
+4,GracefulFailure,5406,5400,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+4,GracefulFailure,5406,5400,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+4,GracefulFailure,5406,5400,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GracefulFailure,5406,5400,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,GracefulFailure,5442,5445,decors,origine hors pack,3,1296440,res/images/levelimages/MachineWheel1Small.png | res/images/levelimages/stormCloud1.png | res/levels/GracefulFailure/bg.png
+4,GracefulFailure,5442,5445,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_bl.png | res/images/levelimages/pipe_horiz.png
+4,GracefulFailure,5442,5445,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+4,GracefulFailure,5442,5445,masques,origine hors pack,1,9604,res/balls/generic/shadowCircle49.png
+4,GracefulFailure,5442,5445,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,GracefulFailure,5442,5445,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,AB3,6423,6420,decors,origine hors pack,21,2521128,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/lf3.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/pterminalPole.png | res/images/levelimages/wheel2black.png | res/levels/AB3/Alice.png | res/levels/AB3/AliceBg.png | res/levels/AB3/Bob.png | res/levels/AB3/BobBg.png | res/levels/AB3/bg.png | res/levels/AB3/c1.png | res/levels/AB3/c2.png | res/levels/AB3/c3.png | res/levels/AB3/c4.png | res/levels/AB3/cSupport1.png | res/levels/AB3/cliffL.png | res/levels/AB3/cliffR.png
+4,AB3,6423,6420,interface,origine hors pack,2,23140,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png
+4,AB3,6423,6420,decors,pack,1,335872,res/images/levelimages/bush_fg1a.png
+4,AB3,6423,6420,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,AB3,6423,6420,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,AB3,6459,6465,decors,origine hors pack,21,2521128,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/lf3.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/pterminalPole.png | res/images/levelimages/wheel2black.png | res/levels/AB3/Alice.png | res/levels/AB3/AliceBg.png | res/levels/AB3/Bob.png | res/levels/AB3/BobBg.png | res/levels/AB3/bg.png | res/levels/AB3/c1.png | res/levels/AB3/c2.png | res/levels/AB3/c3.png | res/levels/AB3/c4.png | res/levels/AB3/cSupport1.png | res/levels/AB3/cliffL.png | res/levels/AB3/cliffR.png
+4,AB3,6459,6465,interface,origine hors pack,2,23140,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png
+4,AB3,6459,6465,decors,pack,1,335872,res/images/levelimages/bush_fg1a.png
+4,AB3,6459,6465,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,AB3,6459,6465,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,AB3,6495,6495,decors,origine hors pack,21,2521128,res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blur.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/lf3.png | res/images/levelimages/pipeCap_closed_ISH.png | res/images/levelimages/pipe_bend_bl_ISH.png | res/images/levelimages/pipe_horiz_ISH.png | res/images/levelimages/pterminalPole.png | res/images/levelimages/wheel2black.png | res/levels/AB3/Alice.png | res/levels/AB3/AliceBg.png | res/levels/AB3/Bob.png | res/levels/AB3/BobBg.png | res/levels/AB3/bg.png | res/levels/AB3/c1.png | res/levels/AB3/c2.png | res/levels/AB3/c3.png | res/levels/AB3/c4.png | res/levels/AB3/cSupport1.png | res/levels/AB3/cliffL.png | res/levels/AB3/cliffR.png
+4,AB3,6495,6495,interface,origine hors pack,3,285284,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png | res/movie/levelinfotransition_in/leafbunch.png
+4,AB3,6495,6495,decors,pack,1,335872,res/images/levelimages/bush_fg1a.png
+4,AB3,6495,6495,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,AB3,6495,6495,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,TheServer,7459,7455,decors,origine hors pack,7,2504224,res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/pterminalPole.png | res/levels/TheServer/bg.png | res/levels/TheServer/bg_hills.png | res/levels/TheServer/row1.png | res/levels/TheServer/server.png
+4,TheServer,7459,7455,interface,origine hors pack,2,23140,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png
+4,TheServer,7459,7455,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png
+4,TheServer,7459,7455,physique,origine hors pack,1,524288,res/levels/TheServer/platform.png
+4,TheServer,7459,7455,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+4,TheServer,7459,7455,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,TheServer,7459,7455,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,TheServer,7495,7500,decors,origine hors pack,7,2504224,res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/pterminalPole.png | res/levels/TheServer/bg.png | res/levels/TheServer/bg_hills.png | res/levels/TheServer/row1.png | res/levels/TheServer/server.png
+4,TheServer,7495,7500,interface,origine hors pack,2,23140,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png
+4,TheServer,7495,7500,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png
+4,TheServer,7495,7500,physique,origine hors pack,1,524288,res/levels/TheServer/platform.png
+4,TheServer,7495,7500,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+4,TheServer,7495,7500,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,TheServer,7495,7500,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,TheServer,7531,7530,decors,origine hors pack,7,2504224,res/images/levelimages/momBbBlack.png | res/images/levelimages/momBbPolesBlack.png | res/images/levelimages/pterminalPole.png | res/levels/TheServer/bg.png | res/levels/TheServer/bg_hills.png | res/levels/TheServer/row1.png | res/levels/TheServer/server.png
+4,TheServer,7531,7530,interface,origine hors pack,2,23140,res/images/exit_arrow.png | res/images/levelimages/pterminalMonitor_up.png
+4,TheServer,7531,7530,decors,pack,3,1033472,res/images/levelimages/pipeCap_closed.png | res/images/levelimages/pipe_bend_tl.png | res/images/levelimages/pipe_horiz.png
+4,TheServer,7531,7530,physique,origine hors pack,1,524288,res/levels/TheServer/platform.png
+4,TheServer,7531,7530,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+4,TheServer,7531,7530,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,TheServer,7531,7530,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+4,MOM,7776,7770,decors,origine hors pack,5,1902324,res/levels/MOM/bg.png | res/levels/MOM/gameWindow.png | res/levels/MOM/uiBar.png | res/levels/MOM/uiConsole.png | res/levels/MOM/wallpaper.png
+4,MOM,7776,7770,interface,origine hors pack,1,61952,res/levels/MOM/MOM_icon_up.png
+4,MOM,7776,7770,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,MOM,7812,7815,decors,origine hors pack,5,1902324,res/levels/MOM/bg.png | res/levels/MOM/gameWindow.png | res/levels/MOM/uiBar.png | res/levels/MOM/uiConsole.png | res/levels/MOM/wallpaper.png
+4,MOM,7812,7815,interface,origine hors pack,1,61952,res/levels/MOM/MOM_icon_up.png
+4,MOM,7812,7815,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,MOM,7848,7845,decors,origine hors pack,5,1902324,res/levels/MOM/bg.png | res/levels/MOM/gameWindow.png | res/levels/MOM/uiBar.png | res/levels/MOM/uiConsole.png | res/levels/MOM/wallpaper.png
+4,MOM,7848,7845,interface,origine hors pack,1,61952,res/levels/MOM/MOM_icon_up.png
+4,MOM,7848,7845,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,Deliverance,8139,8145,decors,origine hors pack,20,4842276,res/images/levelimages/gearBallbuster.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/images/levelimages/wheel1black.png | res/levels/Deliverance/binBg.png | res/levels/Deliverance/binL.png | res/levels/Deliverance/binR.png | res/levels/Deliverance/pipe2.png | res/levels/Deliverance/pipe3.png | res/levels/Deliverance/shaftBg.png | res/levels/Deliverance/shaftMainL.png | res/levels/Deliverance/shaftMainR.png | res/levels/Deliverance/upperBg.png | res/levels/Deliverance/upperGround.png | res/levels/Deliverance/wiroot1.png | res/levels/Deliverance/wiroot2.png
+4,Deliverance,8139,8145,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,Deliverance,8175,8175,decors,origine hors pack,20,4842276,res/images/levelimages/gearBallbuster.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/images/levelimages/wheel1black.png | res/levels/Deliverance/binBg.png | res/levels/Deliverance/binL.png | res/levels/Deliverance/binR.png | res/levels/Deliverance/pipe2.png | res/levels/Deliverance/pipe3.png | res/levels/Deliverance/shaftBg.png | res/levels/Deliverance/shaftMainL.png | res/levels/Deliverance/shaftMainR.png | res/levels/Deliverance/upperBg.png | res/levels/Deliverance/upperGround.png | res/levels/Deliverance/wiroot1.png | res/levels/Deliverance/wiroot2.png
+4,Deliverance,8175,8175,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+4,Deliverance,8211,8205,decors,origine hors pack,20,4842276,res/images/levelimages/gearBallbuster.png | res/images/levelimages/ish_bush.png | res/images/levelimages/ish_cloud.png | res/images/levelimages/ish_scanlines.png | res/images/levelimages/ish_tree.png | res/images/levelimages/signpostPole_ish.png | res/images/levelimages/signpost_ish.png | res/images/levelimages/wheel1black.png | res/levels/Deliverance/binBg.png | res/levels/Deliverance/binL.png | res/levels/Deliverance/binR.png | res/levels/Deliverance/pipe2.png | res/levels/Deliverance/pipe3.png | res/levels/Deliverance/shaftBg.png | res/levels/Deliverance/shaftMainL.png | res/levels/Deliverance/shaftMainR.png | res/levels/Deliverance/upperBg.png | res/levels/Deliverance/upperGround.png | res/levels/Deliverance/wiroot1.png | res/levels/Deliverance/wiroot2.png
+4,Deliverance,8211,8205,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,InfestyTheWorm,1341,1335,decors,origine hors pack,4,402048,res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/InfestyTheWorm/bg.png
+5,InfestyTheWorm,1341,1335,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+5,InfestyTheWorm,1341,1335,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,InfestyTheWorm,1341,1335,physique,origine hors pack,2,991232,res/levels/InfestyTheWorm/p1.png | res/levels/InfestyTheWorm/p2.png
+5,InfestyTheWorm,1341,1335,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,InfestyTheWorm,1341,1335,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,InfestyTheWorm,1341,1335,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,InfestyTheWorm,1341,1335,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,InfestyTheWorm,1377,1380,decors,origine hors pack,4,402048,res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/InfestyTheWorm/bg.png
+5,InfestyTheWorm,1377,1380,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+5,InfestyTheWorm,1377,1380,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,InfestyTheWorm,1377,1380,physique,origine hors pack,2,991232,res/levels/InfestyTheWorm/p1.png | res/levels/InfestyTheWorm/p2.png
+5,InfestyTheWorm,1377,1380,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,InfestyTheWorm,1377,1380,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,InfestyTheWorm,1377,1380,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,InfestyTheWorm,1377,1380,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,InfestyTheWorm,1413,1410,decors,origine hors pack,4,402048,res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/InfestyTheWorm/bg.png
+5,InfestyTheWorm,1413,1410,particules,pack,5,176320,res/images/fx/fx_leaf1.png | res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf4.png | res/images/fx/fx_leaf5.png
+5,InfestyTheWorm,1413,1410,decors,pack,2,283616,res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,InfestyTheWorm,1413,1410,physique,origine hors pack,2,991232,res/levels/InfestyTheWorm/p1.png | res/levels/InfestyTheWorm/p2.png
+5,InfestyTheWorm,1413,1410,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,InfestyTheWorm,1413,1410,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,InfestyTheWorm,1413,1410,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,InfestyTheWorm,1413,1410,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,HTInnovationCommittee,2143,2145,decors,origine hors pack,7,1498256,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/gear1blur.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/HTInnovationCommittee/bg.png | res/levels/HTInnovationCommittee/p1.png
+5,HTInnovationCommittee,2143,2145,particules,pack,3,104000,res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf5.png
+5,HTInnovationCommittee,2143,2145,decors,pack,3,3068896,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,HTInnovationCommittee,2143,2145,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,HTInnovationCommittee,2143,2145,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,HTInnovationCommittee,2143,2145,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,HTInnovationCommittee,2143,2145,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,HTInnovationCommittee,2179,2175,decors,origine hors pack,7,1498256,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/gear1blur.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/HTInnovationCommittee/bg.png | res/levels/HTInnovationCommittee/p1.png
+5,HTInnovationCommittee,2179,2175,particules,pack,3,104000,res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf5.png
+5,HTInnovationCommittee,2179,2175,decors,pack,3,3068896,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,HTInnovationCommittee,2179,2175,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,HTInnovationCommittee,2179,2175,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,HTInnovationCommittee,2179,2175,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,HTInnovationCommittee,2179,2175,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,HTInnovationCommittee,2215,2220,decors,origine hors pack,7,1498256,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/gear1blur.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/wogcCloud2.png | res/levels/HTInnovationCommittee/bg.png | res/levels/HTInnovationCommittee/p1.png
+5,HTInnovationCommittee,2215,2220,particules,pack,3,104000,res/images/fx/fx_leaf2.png | res/images/fx/fx_leaf3.png | res/images/fx/fx_leaf5.png
+5,HTInnovationCommittee,2215,2220,decors,pack,3,3068896,res/images/levelimages/bush_leafy_1.png | res/images/levelimages/pipe_horiz.png | res/images/levelimages/signpost_brown.png
+5,HTInnovationCommittee,2215,2220,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+5,HTInnovationCommittee,2215,2220,masques,origine hors pack,2,23528,res/balls/generic/shadowCircle49.png | res/balls/generic/shadowCircle59.png
+5,HTInnovationCommittee,2215,2220,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,HTInnovationCommittee,2215,2220,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,WeatherVane,2896,2895,decors,origine hors pack,10,2152024,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/pipe_horiz_Black.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/wheel2black.png | res/images/levelimages/wogcCloud1.png | res/levels/WeatherVane/bg.png | res/levels/WeatherVane/main.png | res/levels/WeatherVane/vaneMain.png
+5,WeatherVane,2896,2895,decors,pack,1,63200,res/images/levelimages/signpost_gray.png
+5,WeatherVane,2896,2895,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,WeatherVane,2896,2895,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,WeatherVane,2896,2895,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,WeatherVane,2932,2925,decors,origine hors pack,10,2152024,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/pipe_horiz_Black.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/wheel2black.png | res/images/levelimages/wogcCloud1.png | res/levels/WeatherVane/bg.png | res/levels/WeatherVane/main.png | res/levels/WeatherVane/vaneMain.png
+5,WeatherVane,2932,2925,decors,pack,1,63200,res/images/levelimages/signpost_gray.png
+5,WeatherVane,2932,2925,interface,origine hors pack,1,2080,res/images/exit_arrow.png
+5,WeatherVane,2932,2925,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,WeatherVane,2932,2925,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,WeatherVane,2968,2970,decors,origine hors pack,10,2152024,res/images/levelimages/blackBogTree.png | res/images/levelimages/bush_leafy_1b_black.png | res/images/levelimages/gear1blurBlack.png | res/images/levelimages/pipe_horiz_Black.png | res/images/levelimages/signpostPole_gray.png | res/images/levelimages/wheel2black.png | res/images/levelimages/wogcCloud1.png | res/levels/WeatherVane/bg.png | res/levels/WeatherVane/main.png | res/levels/WeatherVane/vaneMain.png
+5,WeatherVane,2968,2970,decors,pack,1,63200,res/images/levelimages/signpost_gray.png
+5,WeatherVane,2968,2970,interface,origine hors pack,2,264224,res/images/exit_arrow.png | res/movie/levelinfotransition_in/leafbunch.png
+5,WeatherVane,2968,2970,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,WeatherVane,2968,2970,polices,origine hors pack,2,4161536,res/fonts/TwCenMTCondensedExtraBold18_2x.png | res/fonts/TwCenMTCondensedExtraBold26_2x.png
+5,ObservatoryObservationStation,3710,3705,decors,origine hors pack,6,1188480,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/ObservatoryObservationStation/bg.png
+5,ObservatoryObservationStation,3710,3705,decors,pack,2,399072,res/images/levelimages/bush_fg1a.png | res/images/levelimages/signpost_brown.png
+5,ObservatoryObservationStation,3710,3705,physique,origine hors pack,7,1952696,res/levels/ObservatoryObservationStation/is_f1.png | res/levels/ObservatoryObservationStation/is_f2.png | res/levels/ObservatoryObservationStation/is_f3.png | res/levels/ObservatoryObservationStation/is_head.png | res/levels/ObservatoryObservationStation/is_mid.png | res/levels/ObservatoryObservationStation/tcl.png | res/levels/ObservatoryObservationStation/tscp.png
+5,ObservatoryObservationStation,3710,3705,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,ObservatoryObservationStation,3746,3750,decors,origine hors pack,6,1188480,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/ObservatoryObservationStation/bg.png
+5,ObservatoryObservationStation,3746,3750,decors,pack,2,399072,res/images/levelimages/bush_fg1a.png | res/images/levelimages/signpost_brown.png
+5,ObservatoryObservationStation,3746,3750,physique,origine hors pack,7,1952696,res/levels/ObservatoryObservationStation/is_f1.png | res/levels/ObservatoryObservationStation/is_f2.png | res/levels/ObservatoryObservationStation/is_f3.png | res/levels/ObservatoryObservationStation/is_head.png | res/levels/ObservatoryObservationStation/is_mid.png | res/levels/ObservatoryObservationStation/tcl.png | res/levels/ObservatoryObservationStation/tscp.png
+5,ObservatoryObservationStation,3746,3750,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png
+5,ObservatoryObservationStation,3782,3780,decors,origine hors pack,6,1188480,res/images/levelimages/bg_hills_bleeding.png | res/images/levelimages/blackBogTree.png | res/images/levelimages/lf2.png | res/images/levelimages/signpostPole_brown.png | res/images/levelimages/stormCloud1.png | res/levels/ObservatoryObservationStation/bg.png
+5,ObservatoryObservationStation,3782,3780,decors,pack,2,399072,res/images/levelimages/bush_fg1a.png | res/images/levelimages/signpost_brown.png
+5,ObservatoryObservationStation,3782,3780,physique,origine hors pack,7,1952696,res/levels/ObservatoryObservationStation/is_f1.png | res/levels/ObservatoryObservationStation/is_f2.png | res/levels/ObservatoryObservationStation/is_f3.png | res/levels/ObservatoryObservationStation/is_head.png | res/levels/ObservatoryObservationStation/is_mid.png | res/levels/ObservatoryObservationStation/tcl.png | res/levels/ObservatoryObservationStation/tscp.png
+5,ObservatoryObservationStation,3782,3780,interface,pack,2,306432,res/images/uiMenu.png | res/images/uiRetry.png

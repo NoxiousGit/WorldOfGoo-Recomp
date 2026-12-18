@@ -1,0 +1,88 @@
+{
+ "reference": "f835b49835af73c8fc43796cd673b44f5d6d608fb94ba09ca736f77da990f97c",
+ "ipa": "0e6bd92cef73e5ff98b6ac765df7fcef4e69ccf241423612f7921c390617d835",
+ "sections": {
+  ".wog": {
+   "address": "0x40000",
+   "bytes": 1163264,
+   "sha256": "5dc899d8057b5b17a5c503f53a966350319dbca120fe2d4f0b8576f0e01e3a39",
+   "flags": 6
+  },
+  ".wdata": {
+   "address": "0x15c000",
+   "bytes": 262144,
+   "sha256": "7c867c58f274a7f767cc3b6f6aa926e6245ba228c0dc3ee9c6195f45ee4ec849",
+   "flags": 3
+  }
+ },
+ "personal": {
+  "package": "org.worldofgoo.recomp",
+  "certificate": "604286e436c68a308a8024ab0638e44e3ea6cbb7fc62f264b4a1fcd8b29d0ffb",
+  "apk": "d7b6edec6f8e943fdb9f533da57a9c30b6917bdca45e300eeedbd82658b5a081",
+  "repeat": "d7b6edec6f8e943fdb9f533da57a9c30b6917bdca45e300eeedbd82658b5a081",
+  "so": "a12883f7dfbf085792e5fd61a2fb41d154eedca7fa9109333388a9eeead5a21b",
+  "sources": {
+   "v09/build09.py": "0912bf863715ce26e1a66e6fd160abb5222f67fd024ec31473e8a89bb43f2c4d",
+   "v09/app/Framing.java": "0292b02fb864cab8d10b8ad68901764f0adfb17c44c8fe8c21f2aeaadd8c9b17",
+   "v09/app/HdStore.java": "389cdff1d8a4f77c0807e6c4eeba4af9b0b9281c8234228e78a607e3c76147fb",
+   "v09/app/Launcher.java": "133e64239d093acf94440d7b0af75ac97108f16d7ad9a50b22042e601d2805a0",
+   "v09/app/Living.java": "4a3ae3c7b0ee3a6c5d2996d0816cab6cf659cd1f1b80e38449efff492d3911d0",
+   "v09/app/LocalArt.java": "14d9837614a7401e60146fe0d09508593ea05755b599c90adb32d987849e7715",
+   "v09/app/Play.java": "d73033fc421da73dc26b803b10de25dd80c233800b76736aabd97738e10c4228",
+   "v09/app/Stage.java": "88fc7e97703b09505da48a5769bae866f117cef16ca97ce4555b7f60da8824ae",
+   "v09/app/android_log.hpp": "85c6f0d9a76bbc3ad3ac2f158525c36ad34caddb562faab23ea446ce50004e51",
+   "v09/app/AndroidManifest.xml": "d26a0e2b512a132594e2148a59f247c4e108524058798f0d408c45130e57fa17",
+   "v09/app/audio05.hpp": "b8a7dccf60b8170656c2bdf7c4477f12fdd4ce9d071ee143d663bc278bb5cbf9",
+   "v09/app/avd.hpp": "12c8779852cbf4e77970e96ce3255c91ae30f38f6724656f29cae20d228b1669",
+   "v09/app/blend04.hpp": "b5b12bdc7d79c3523ae167cd6f78b361ff7fae216225af134ec720535fa23a01",
+   "v09/app/bridge.hpp": "b92611a2498dc485153971e97946566e6424e81e042fdbad2dce51fb0892875f",
+   "v09/app/fixed05.hpp": "59b0c1935c97ee2a8a02e18fbda82e1bad7141e97c03a204f7bb8395b24fc3ae",
+   "v09/app/geometry.hpp": "c104da22223bbbf197fcfbcfecb7286a18d811427991e931cbf89ff2a5bb3059",
+   "v09/app/hd-keys.tsv": "78c1bb283925904926ea0c30c10f77eed5033ee60095057d868e35aba2275718",
+   "v09/app/hd.hpp": "9f25b80a67b030e2b0a129ebec222348b7e2bda4c4960276a0b73b897c9dc024",
+   "v09/app/icon.xml": "eb434cffd8eb5ab9ea82f72ec71573b8a7f77066c6c69dd5e10f6772a9ab11bc",
+   "v09/app/input.hpp": "0fe2d0f8c99631aaa8b5af4d283c15e2c11aa1983354da7bb517e8f4196aac95",
+   "v09/app/lifetime.hpp": "0ac2a06a6a8d82e994abbb89e58bb01916dc4aeb62aafffbab896f9bd4bd1d96",
+   "v09/app/probe05.hpp": "ebc5fc4b8e796b81bc065534544cf8f6bc8a7084743885a31cfaae2657f5b1b3",
+   "v09/app/scenery.hpp": "764751637c3560bec6ab084f91fb1299b01898101a35ec2eb241bd89271aec3a",
+   "v09/app/strip05.hpp": "395de36382b56b7c3046d59ccc7506aae1b0c2711a11ac870c8fb7be660a28cd",
+   "v09/app/surface.hpp": "1fd456a6ba3fe0fc230e5218d86b73834bc547f5016a38f17e6aed9b1f78b226"
+  }
+ },
+ "lab": {
+  "package": "org.worldofgoo.recomp.lab",
+  "certificate": "604286e436c68a308a8024ab0638e44e3ea6cbb7fc62f264b4a1fcd8b29d0ffb",
+  "apk": "c7656ccfd6f8ab3a37ab4d1d9f8e94014859e765366c50a379a18927a2725ab5",
+  "repeat": "c7656ccfd6f8ab3a37ab4d1d9f8e94014859e765366c50a379a18927a2725ab5",
+  "so": "5b9310a0da6ba088cea561e7dcfe1017e8d5aec6f2404edd1d95bd6f4c491ed3",
+  "sources": {
+   "v09/build09.py": "0912bf863715ce26e1a66e6fd160abb5222f67fd024ec31473e8a89bb43f2c4d",
+   "v09/app/Framing.java": "0292b02fb864cab8d10b8ad68901764f0adfb17c44c8fe8c21f2aeaadd8c9b17",
+   "v09/app/HdStore.java": "389cdff1d8a4f77c0807e6c4eeba4af9b0b9281c8234228e78a607e3c76147fb",
+   "v09/app/Living.java": "4a3ae3c7b0ee3a6c5d2996d0816cab6cf659cd1f1b80e38449efff492d3911d0",
+   "v09/app/LocalArt.java": "14d9837614a7401e60146fe0d09508593ea05755b599c90adb32d987849e7715",
+   "v09/app/Stage.java": "88fc7e97703b09505da48a5769bae866f117cef16ca97ce4555b7f60da8824ae",
+   "v09/app/android_log.hpp": "85c6f0d9a76bbc3ad3ac2f158525c36ad34caddb562faab23ea446ce50004e51",
+   "v09/app/AndroidManifest.xml": "d26a0e2b512a132594e2148a59f247c4e108524058798f0d408c45130e57fa17",
+   "v09/app/audio05.hpp": "b8a7dccf60b8170656c2bdf7c4477f12fdd4ce9d071ee143d663bc278bb5cbf9",
+   "v09/app/avd.hpp": "12c8779852cbf4e77970e96ce3255c91ae30f38f6724656f29cae20d228b1669",
+   "v09/app/Bench.java": "d992cc2e2b8ffdc65ac359843355e164e005aa5a7d98d4d68fa774f0884edcc9",
+   "v09/app/blend04.hpp": "b5b12bdc7d79c3523ae167cd6f78b361ff7fae216225af134ec720535fa23a01",
+   "v09/app/bridge.hpp": "b92611a2498dc485153971e97946566e6424e81e042fdbad2dce51fb0892875f",
+   "v09/app/fixed05.hpp": "59b0c1935c97ee2a8a02e18fbda82e1bad7141e97c03a204f7bb8395b24fc3ae",
+   "v09/app/geometry.hpp": "c104da22223bbbf197fcfbcfecb7286a18d811427991e931cbf89ff2a5bb3059",
+   "v09/app/hd-keys.tsv": "78c1bb283925904926ea0c30c10f77eed5033ee60095057d868e35aba2275718",
+   "v09/app/hd.hpp": "9f25b80a67b030e2b0a129ebec222348b7e2bda4c4960276a0b73b897c9dc024",
+   "v09/app/icon.xml": "eb434cffd8eb5ab9ea82f72ec71573b8a7f77066c6c69dd5e10f6772a9ab11bc",
+   "v09/app/input.hpp": "0fe2d0f8c99631aaa8b5af4d283c15e2c11aa1983354da7bb517e8f4196aac95",
+   "v09/app/Launcher.java": "133e64239d093acf94440d7b0af75ac97108f16d7ad9a50b22042e601d2805a0",
+   "v09/app/lifetime.hpp": "0ac2a06a6a8d82e994abbb89e58bb01916dc4aeb62aafffbab896f9bd4bd1d96",
+   "v09/app/Play.java": "d73033fc421da73dc26b803b10de25dd80c233800b76736aabd97738e10c4228",
+   "v09/app/probe05.hpp": "ebc5fc4b8e796b81bc065534544cf8f6bc8a7084743885a31cfaae2657f5b1b3",
+   "v09/app/scenery.hpp": "764751637c3560bec6ab084f91fb1299b01898101a35ec2eb241bd89271aec3a",
+   "v09/app/strip05.hpp": "395de36382b56b7c3046d59ccc7506aae1b0c2711a11ac870c8fb7be660a28cd",
+   "v09/app/surface.hpp": "1fd456a6ba3fe0fc230e5218d86b73834bc547f5016a38f17e6aed9b1f78b226"
+  }
+ },
+ "pack": "715572db433c643d1eb7aae5c1d22eaa309cf630de3565cc2c7e7950f541b19d"
+}
