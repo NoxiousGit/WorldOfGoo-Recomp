@@ -6,4 +6,4 @@
 4. Installer l’APK sur Android 11+ ARM64, puis importer la même IPA dans LL06.
 5. Générer le pack HD séparément avec Vulkan, puis importer le ZIP HD dans le launcher.
 
-Ne pas partager BuilderData, l’IPA ou les fichiers produits. Conserver votre signature pour les mises à jour.
+Conserver BuilderData et votre IPA en privé. Conserver votre signature pour les mises à jour.
