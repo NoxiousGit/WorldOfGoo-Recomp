@@ -2,6 +2,8 @@
 
 [Français](README.fr.md) · [Builder 1.0](https://github.com/NoxiousGit/WorldOfGoo-Recomp/releases/tag/v1.0) · [Installation](INSTALL.md) · [Crédits / Credits](CREDITS.md) · [Licence / License](LICENSE)
 
+*Leave a Star if you like this project* 🤩
+
 Native Android ARM64 static recompilation of World of Goo. The portable Windows x64 Builder generates and signs the APK locally from your compatible IPA.
 
 Original ARM64 program and 50 Hz physics, interpolated 60/120 FPS presentation, Hor+ fullscreen, Android interruption handling and Living Launcher LL06.
